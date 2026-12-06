@@ -85,7 +85,7 @@ td .x{border:0;background:none;color:var(--mut);font-size:18px;min-width:36px;mi
 </section>
 <script>
 {
-const REST='https://fapi.binance.com',WS='wss://fstream.binance.com/stream?streams=';
+const REST='https://fapi.binance.com',WS='wss://fstream.binance.com/market/stream?streams=';let gotWS=false,poll=null;
 const DEF=['NVDAUSDT','TSLAUSDT','AAPLUSDT','AMZNUSDT','MSFTUSDT','METAUSDT','GOOGLUSDT','COINUSDT','MSTRUSDT','XAUUSDT','XAGUSDT'];
 const TFS=[['15m','1일',96],['1h','1주',168],['4h','1달',180],['1d','6달',180]];
 let list=DEF.slice(),sel='NVDAUSDT',tf=TFS[0],tick={},kl=[],wsA=null,wsB=null;
@@ -117,9 +117,18 @@ function connA(){
  if(!list.length)return;
  wsA=new WebSocket(WS+list.map(s=>s.toLowerCase()+'@ticker').join('/'));
  wsA.onopen=()=>status(true,'실시간');
- wsA.onmessage=e=>{const d=JSON.parse(e.data).data;if(!d)return;tick[d.s]=d;rows();if(d.s===sel)head()};
+ wsA.onmessage=e=>{const d=JSON.parse(e.data).data;if(!d)return;gotWS=true;tick[d.s]=d;rows();if(d.s===sel)head()};
  wsA.onclose=()=>{status(false,'재연결 중…');setTimeout(connA,3000)};
 }
+async function rest(){
+ try{const r=await fetch(REST+'/fapi/v1/ticker/24hr');if(!r.ok)throw 0;const a=await r.json();
+  a.forEach(t=>{if(list.includes(t.symbol))tick[t.symbol]={s:t.symbol,c:t.lastPrice,p:t.priceChange,P:t.priceChangePercent,h:t.highPrice,l:t.lowPrice,q:t.quoteVolume}});
+  rows();head();if(!gotWS)status(true,'10초마다 갱신');
+  const m=await (await fetch(REST+'/fapi/v1/premiumIndex?symbol='+sel)).json();
+  if(m&&m.markPrice){$('mk').textContent=fp(m.markPrice);const rr=+m.lastFundingRate*100;$('fd').textContent=(rr>=0?'+':'')+rr.toFixed(4)+'%';$('fd').className='num '+cls(rr)}
+ }catch(e){if(!gotWS)status(false,'연결 실패 — 바이낸스 접속이 막혔을 수 있음')}
+}
+setTimeout(()=>{if(!gotWS){rest();poll=setInterval(()=>{if(!gotWS)rest()},10000)}},6000);
 function connB(){
  if(wsB){wsB.onclose=null;wsB.close()}
  const s=sel.toLowerCase();
