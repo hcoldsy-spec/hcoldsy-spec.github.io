@@ -1,0 +1,12 @@
+{
+ "stores": [
+  {"name": "Richmond Hill", "address": "9737 Yonge St, Richmond Hill, ON L4C 8S7", "phones": [["", "905-883-6200"]], "hours": "8:30 AM ~ 11:00 PM"},
+  {"name": "Steeles", "address": "370 Steeles Ave W, Thornhill, ON L4J 6X1", "phones": [["", "289-597-6500"]], "hours": "8:30 AM ~ 10:00 PM"},
+  {"name": "Finch", "address": "5545 Yonge St, North York, ON M2N 5S3", "phones": [["", "416-227-0300"]], "hours": "9:00 AM ~ 12:00 AM"},
+  {"name": "North York", "address": "5323 Yonge St, North York, ON M2N 5R4", "phones": [["", "416-792-1131"]], "hours": "9:00 AM ~ 12:00 AM"},
+  {"name": "Sheppard", "address": "4885 Yonge St, North York, ON M2N 5N4", "phones": [["", "416-224-0001"]], "hours": "9:00 AM ~ 12:00 AM"},
+  {"name": "Cummer", "address": "5803 Yonge St, North York, ON M2M 3V5", "phones": [["", "647-368-7500"]], "hours": "7:00 AM ~ 11:00 PM"},
+  {"name": "Bloor", "address": "703 Yonge St, Toronto, ON M4Y 2B2", "phones": [["", "647-340-3500"]], "hours": "9:00 AM ~ 11:00 PM"},
+  {"name": "Dundas", "address": "338 Yonge St, Toronto, ON M5B 1R8", "phones": [["", "647-350-3100"]], "hours": "9:00 AM ~ 11:00 PM"}
+ ]
+}

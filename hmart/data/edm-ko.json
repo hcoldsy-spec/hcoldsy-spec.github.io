@@ -1,0 +1,436 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://ab.hmart.ca/data/file/slide/1613818094_kI1VUOeW_bb046c66ee8500849fe20e9151b98b967a4159be.jpg",
+    "href": "#/flyer"
+   }
+  ],
+  "banners": {
+   "flyer": "https://ab.hmart.ca/data/file/banner/1_copy_7_1614105286_kUKeW2BD_6ec06d5b19aa244c8a36f307e07528201cce8da7.jpg",
+   "bakery": "https://ab.hmart.ca/data/file/banner/1_copy_7_1614105286_wqabRKTX_36d88faab2c93f906c8109895f6d562cfcd1f167.jpg",
+   "catering": "https://ab.hmart.ca/data/file/banner/1_copy_7_3091412006_Cl9yIgBK_7e55a561e1636849edd9ae15e624d46b2ae783fd.jpg"
+  }
+ },
+ "flyer": {
+  "title": "Weekly Flyer",
+  "intro": [
+   [
+    "p",
+    "2026's Last Flyer! · 2026년의 마지막 전단!"
+   ]
+  ],
+  "pdf": "https://ab.hmart.ca/data/file/flyer/3091412006_5zXj8mVi_9f105a79153cfc78106dc908c0e7ba567e4286c8.pdf",
+  "pages": [
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_8iYKUce4_89f4e31457afc86265e401c9807ec636d7e589d0.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_8iYKUce4_89f4e31457afc86265e401c9807ec636d7e589d0.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_wDo2aJXZ_342afd3213cf4387eee1122fb79527870fae93ca.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_wDo2aJXZ_342afd3213cf4387eee1122fb79527870fae93ca.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_1B8M0CTb_d3f1b89486a1a444f4909392cfe9d75340821631.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_1B8M0CTb_d3f1b89486a1a444f4909392cfe9d75340821631.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_LwI2Or5l_32acae876b97808ae50cde61f7bdd86b7f406e40.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_LwI2Or5l_32acae876b97808ae50cde61f7bdd86b7f406e40.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_CF5nRrjL_95af4b441c51ae61f1737645e488acdfcc1b7511.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_CF5nRrjL_95af4b441c51ae61f1737645e488acdfcc1b7511.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_ALtJl2RW_47d83bd5c90ba871f1f5dcac566a08f28af7fb2d.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_ALtJl2RW_47d83bd5c90ba871f1f5dcac566a08f28af7fb2d.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_Y4K3bPDk_f456f1bb83bea73e4495d37ec6b268f13656f2ea.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_Y4K3bPDk_f456f1bb83bea73e4495d37ec6b268f13656f2ea.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_YrIQWVxa_e9370e46c4ef886ab641c7b9cc1dbfbaedf03a81.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_YrIQWVxa_e9370e46c4ef886ab641c7b9cc1dbfbaedf03a81.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_tsjLMqyA_ae4ccb57437fef8aed6ff34e29ff0cea103a1176.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_tsjLMqyA_ae4ccb57437fef8aed6ff34e29ff0cea103a1176.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_6iwCItkA_0a5f074dca45119c590939723d6bef0dd2785205.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_6iwCItkA_0a5f074dca45119c590939723d6bef0dd2785205.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_DZbU8xHO_d2135ffe54af91dcbf083e37b7a3544d6e3a7c03.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_DZbU8xHO_d2135ffe54af91dcbf083e37b7a3544d6e3a7c03.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_uONyVDBw_50708920fcc9d9beb6b2fbd711a20151d3815b2a.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_uONyVDBw_50708920fcc9d9beb6b2fbd711a20151d3815b2a.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_GxsdOWUH_0cd42593520a075914db98b1970d9067bf037764.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_GxsdOWUH_0cd42593520a075914db98b1970d9067bf037764.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_oYkMZGti_8c77474ed047c6b0abb16807a95e8aab552ed9dc.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_oYkMZGti_8c77474ed047c6b0abb16807a95e8aab552ed9dc.jpg"
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Edmonton South",
+   "map": "https://ab.hmart.ca/img/ab_map_1.jpg",
+   "address": "#570-3803 Calgary Trail NW, Edmonton, AB T6J 5M8",
+   "phones": [
+    [
+     "",
+     "780-758-5577"
+    ],
+    [
+     "BBQ",
+     "587-985-5464"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:30 PM"
+  },
+  {
+   "name": "Edmonton UA",
+   "map": "https://ab.hmart.ca/img/ab_map_3.jpg",
+   "address": "8225-112 st. NW Edmonton, AB T6G 2L9",
+   "phones": [
+    [
+     "",
+     "780-756-6777"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:30 PM"
+  }
+ ],
+ "company": [
+  [
+   "t",
+   "10"
+  ],
+  [
+   "lead",
+   "안녕하세요, 고객과 함께하는 한아름 마트 밴쿠버입니다."
+  ],
+  [
+   "img",
+   "https://ab.hmart.ca/img/c10_1.jpg"
+  ],
+  [
+   "p",
+   "1990년대는 ‘사랑과 정성’이라는 기업정신에 기초하여, 종합 물류시스템을 구축하고 일류 Asian Food Specialty Market을 지향하였습니다. 2000년대 제 2의 도약의 시기를 맞이하여 H - Mart 기업브랜드화를 성공시키고 Super H Mart를 탄생 시킴으로써 이 분야의 선두주자로서 자리매김을 하였습니다."
+  ],
+  [
+   "p",
+   "저희 H-Mart는 본사를 중심으로 지역별, 지점별로 최적의 운영시스템과 이를 유기적으로 연결시키는 전사적 통합시스템을 운영하여, 재고의 적정화, 구매단가의 최소화, 신선도 제고를 도모하고 나아가 고객에게 신선하고 품질 좋은 상품을 저렴하게 제공하고 있습니다."
+  ],
+  [
+   "p",
+   "한아름 마트는 2008년 12월 개점한 워싱턴주 린우드 매장을 포함하여 2009년 현재 북미에 36개 매장 네트워크를 구축하고 있으며, 최대의 아시안 슈퍼마켓으로서의 규모와 위치를 점하고 있습니다.\nH-Mart는 ‘한국상품을 통한 한국문화전달’, ‘지역사회와 이민사회 기여’라는 사명감을 바탕으로 언제나 고객과 함께 하는 한국 대표기업이 되기 위하여 노력하고 있습니다."
+  ],
+  [
+   "p",
+   "감사합니다."
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "포인트 적립으로 고객에게 추가 세이빙 기회를 드립니다."
+  ],
+  [
+   "h",
+   "H-Mart Saving Card(회원가입)"
+  ],
+  [
+   "p",
+   "H-Mart 세이빙 카드를 신청하시면 저희 마트의 회원이 되십니다.\n세이빙 카드는 고객이 구매하시는 금액에서 일정 포인트를 카드에 적립하여, 적립된 포인트를 H-Mart 마트 이용시 사용하실 수 있습니다."
+  ],
+  [
+   "h",
+   "1. 포인트 적립"
+  ],
+  [
+   "p",
+   "구매금액의 1% 에 해당하는 포인트를 적립하여 돌려드립니다. 구매 $1불 당 5포인트(1센트에 해당)를 적립하여 드립니다. 500포인트가 $1에 해당하며 2,500포인트부터 사용가능 합니다."
+  ],
+  [
+   "h",
+   "2. 포인트 사용"
+  ],
+  [
+   "p",
+   "H-Mart Saving Card는 Alberta 내 H-Mart 전 매장 에서 사용가능하며, 계산시 캐쉬어에게 사용의사를 말씀하시기 바랍니다."
+  ],
+  [
+   "p",
+   "한아름 포인트 사용시에는 Saving Card를 꼭 지참 해 주시기 바라며, Saving Card 분실시 H-Mart 에는 책임이 없습니다."
+  ],
+  [
+   "p",
+   "저희 H-Mart 는 캐나다 소비자 보호법을 준수하며, 고객 정보 보호에 노력할 것 입니다."
+  ],
+  [
+   "h",
+   "H-Mart Saving Card Q&A"
+  ],
+  [
+   "q",
+   "H-Mart 세이빙카드를 신청하는데 발생하는 비용이있나요?"
+  ],
+  [
+   "a",
+   "H-Mart 세이빙 카드는 모든 고객분들께 H-Mart Alberta가 무료로 제공하는 제도 입니다. 따라서 추가의 신청비용은 들지 않습니다."
+  ],
+  [
+   "q",
+   "H-Mart 세이빙카드를 집에 놓고 왔을 경우, 카드 회원과 같은 혜택을 받을 수 있나요?"
+  ],
+  [
+   "a",
+   "카드를 집에 놓고 오셨을 경우, 카드를 만드실 때 등록하셨던 전화번호를 캐쉬어에게 말씀해 주십시요.\n확인 후 세이빙 카드를 이용하실 때와 동일한 혜택을 받으실 수 있습니다."
+  ],
+  [
+   "q",
+   "H-Mart 세이빙카드를 이용하면서 직불카드 혹은 신용카드로도 계산을 할 수 있나요?"
+  ],
+  [
+   "a",
+   "H-Mart 세이빙카드를 이용하시면서도 직불카드 혹은 신용 카드 모두를 이용 하실 수 있습니다."
+  ],
+  [
+   "q",
+   "H-Mart 세이빙카드는 어디서 만드나요?"
+  ],
+  [
+   "a",
+   "각 지점 매장 내 Customer Service로 오시면 간편하게 만드실 수 있습니다."
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART 환불/교환 규정에 대한 안내입니다."
+  ],
+  [
+   "h",
+   "상품 환불 안내"
+  ],
+  [
+   "h",
+   "일반상품"
+  ],
+  [
+   "p",
+   "7일 이내 교환 및 환불\n냉장, 냉동, 신선 식품 - 48시간 이내에 교환 및 환불 가능\n단, 모든 상품은 반드시 상품 구입시와 동일한 상태 유지"
+  ],
+  [
+   "h",
+   "가전제품"
+  ],
+  [
+   "p",
+   "구매 후 14일 이내에 원형상태로 (사용하지 않은 상태) 에서 교환 및 환불 가능"
+  ],
+  [
+   "h",
+   "Deli & Hot Food 상품"
+  ],
+  [
+   "p",
+   "상품에 이상이 있을시 구매 시점 이후 24시간 내에 환불 가능"
+  ],
+  [
+   "h",
+   "화장품"
+  ],
+  [
+   "p",
+   "포장이 뜯겼거나 사용된 경우 환불 및 교환 불가"
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "H-Mart Gift Card – 모든 이가 가장 원하는 선물! 가족과 이웃들에게 감사의 마음을 H-Mart 기프트 카드로 전하세요."
+  ],
+  [
+   "img",
+   "https://ab.hmart.ca/img/c7_1_Kr.jpg"
+  ],
+  [
+   "q",
+   "H-Mart 기프트 카드는?"
+  ],
+  [
+   "a",
+   "H-Mart가 발행하는 기프트카드로 Alberta 내 H-Mart에서 잔액만큼 횟수에 제한없이 사용하실 수 있으며, 사용후에도 재충전하여 사용 가능합니다."
+  ],
+  [
+   "q",
+   "H-Mart 기프트 카드 구매 방법"
+  ],
+  [
+   "a",
+   "H-Mart가 기프트 카드는 Alberta 내 H-Mart Customer Service에서 구입하실 수 있으며 $20이상 금액을 기프트 카드 금액으로 자유롭게 설정하여 구매하실 수 있습니다."
+  ],
+  [
+   "q",
+   "H-Mart 기프트카드 이용방법"
+  ],
+  [
+   "a",
+   "H-Mart 기프트카드는 Alberta H-Mart 내에서만 사용 가능하며 기프트카드 잔액 내에서 제한 없이 자유롭게 사용 가능합니다. 사용 시 사용금액만큼 잔액에서 차감됩니다."
+  ],
+  [
+   "q",
+   "H-Mart 기프트카드 약관"
+  ],
+  [
+   "a",
+   "- H-Mart 기프트카드는 캐나다 Alberta 내 한아름 매장에서 상품 구매시에만 사용하실 수 있습니다.\n- 구매하신 기프트카드는 현금으로 반환되지 않습니다.\n- 기프트카드로 결제한 후 발생하는 주문취소 결제한 금액만큼 기프트카드로 환불(충전) 됩니다.\n- 기프트카드는 구매 후 타인에게 양도(선물) 할 수 있습니다.\n- H-Mart 기프트카드는 캐나다 Alberta 내 한아름 매장에서 상품 구매시에만 사용하실 수 있습니다.\n- 기프트카드가 위, 변조 또는 기타 부정하게 발행된 경우 잔액에 관계없이 사용자의 카드 사용을 제한할 수 있습니다.\n- 고객 당사자의 소홀로 인한 기프트카드의 훼손, 분실 및 도용에 대하여 책임을 지지 않습니다.\n- 한아름 상품권은 매장 내 입주한 상점에서 사용하실 수 없습니다.\n- 기타 사항은 전화 780-758-5577로 문의하시면 상세히 알려드리겠습니다."
+  ]
+ ],
+ "bakery": [],
+ "catering": [],
+ "popups": [],
+ "bbs1": {
+  "name": "공지사항",
+  "posts": [
+   {
+    "id": 9,
+    "title": "H-MART 홈페이지 새단장!",
+    "blocks": [
+     [
+      "p",
+      "H-MART 홈페이지가"
+     ],
+     [
+      "p",
+      "애드먼튼 지점 오픈(예정)과 함께"
+     ],
+     [
+      "p",
+      "다양한 정보와 서비스를 제공하기 위해"
+     ],
+     [
+      "p",
+      "새롭게 단장하였습니다."
+     ],
+     [
+      "p",
+      "앞으로도 좋은 상품과 고객 만족을 위해"
+     ],
+     [
+      "p",
+      "최선을 다하겠습니다."
+     ],
+     [
+      "p",
+      "감사합니다."
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs2": {
+  "name": "이벤트",
+  "posts": [
+   {
+    "id": 2,
+    "title": "UA Store Lucky Draw Winners Announcement",
+    "blocks": [
+     [
+      "img",
+      "https://ab.hmart.ca/data/editor/2508/cf9a5393a617cad417f644459d53fa4c_1754070233_1428.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs3": {
+  "name": "당첨자발표",
+  "posts": [
+   {
+    "id": 1,
+    "title": "Lucky Draw Winner for July",
+    "blocks": [
+     [
+      "img",
+      "https://ab.hmart.ca/data/editor/1908/9189c289d808c5c2ea5b2e2d147878bf_1564795913_1017.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs4": {
+  "name": "채용안내",
+  "posts": [
+   {
+    "id": 2,
+    "title": "H-Mart 밴쿠버 지역 관리부 직원 모집안내",
+    "blocks": [
+     [
+      "p",
+      "H-Mart에서 밴쿠버 지역을 담당할 관리부 직원을 아래와 같이 모집합니다."
+     ],
+     [
+      "p",
+      "●밴쿠버 지역 매장관리담당"
+     ],
+     [
+      "p",
+      "●주요업무\n-매장관리업무 (총무, 행정)\n-인사관련 기초업무\n-그외 기타 관리업무"
+     ],
+     [
+      "p",
+      "●자격사항\n-한국어및영어구사에특별한문제가없는자.\n-Microsoft Office(Word,Excel) 사용이 가능한 자.\n-Multitasking에 익숙한 자"
+     ],
+     [
+      "p",
+      "●우대조건\n-관련업계 유경험자\n-회계관련"
+     ],
+     [
+      "p",
+      "●그룹보험\n●중식 Allowance 제공"
+     ],
+     [
+      "p",
+      "●기타"
+     ],
+     [
+      "p",
+      "채용되신분에게는 상세한 Training이 제공되므로 경험유무에"
+     ],
+     [
+      "p",
+      "상관없이관심과 열정있으신 분들의 많은 지원 바랍니다."
+     ],
+     [
+      "p",
+      "한글및 영문으로된 Resume와 coverletter 를 sean@hmart.ca로 송부하여 주시기 바랍니다."
+     ],
+     [
+      "p",
+      "선택되신분들에게만 연락을 드릴것이며 그 외 기타 전화, 팩스상의 서류접수 및 문의는 사절합니다."
+     ]
+    ]
+   }
+  ]
+ }
+}

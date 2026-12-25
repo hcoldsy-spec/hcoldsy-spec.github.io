@@ -1,0 +1,37 @@
+name: H Mart 전단·소식 가져오기
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # 3시간마다
+  workflow_dispatch:
+  push:
+    paths: [".github/scripts/hmart_sync.py", ".github/workflows/hmart-sync.yml"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: hmart-sync-${{ github.ref }}
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: 공식 사이트 읽기
+        run: python3 .github/scripts/hmart_sync.py
+      - name: 바뀐 내용 저장
+        if: ${{ !cancelled() }} # 일부 항목이 실패해도 읽은 것은 반영한다
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add hmart/data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "H Mart 전단·소식 갱신"
+          git pull --rebase
+          git push
+          # 이 토큰으로 올린 커밋은 Pages 배포를 일으키지 않아 직접 요청한다
+          if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi

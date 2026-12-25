@@ -1,0 +1,318 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://calgary.hmart.ca/data/file/slide/1613818094_dA3G8aim_a00189319693566e4305e524959063d386ca36bd.jpg",
+    "href": "#/flyer"
+   }
+  ],
+  "banners": {
+   "flyer": "https://calgary.hmart.ca/data/file/banner/3_copy_9_1614105286_T2qAQLgN_144d95a962fee5fb2e38367808386df2dae6f90d.jpg",
+   "bakery": "https://calgary.hmart.ca/data/file/banner/3_copy_9_1614105286_OFr904Q7_ef792455aa86ee474a690699b101c0babf2030de.jpg",
+   "catering": "https://calgary.hmart.ca/data/file/banner/3_copy_9_3091412006_AbDuFJMi_2a5099d685eb9dfcd8130ed135ba23f519eae42d.jpg"
+  }
+ },
+ "flyer": {
+  "title": "Weekly Flyer",
+  "intro": [
+   [
+    "p",
+    "2026's Last Flyer! · 2026년의 마지막 전단!"
+   ]
+  ],
+  "pdf": "https://calgary.hmart.ca/data/file/flyer/3091412006_En0DI2Lq_066509def8b4a6e30471517664207d8ac06a6892.pdf",
+  "pages": [
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_4yeg2idm_2a32ca72c538d6fc75628ae59b2c0788688c99ec.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_4yeg2idm_2a32ca72c538d6fc75628ae59b2c0788688c99ec.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_demoqbpE_af80e8eb65c3b8c30da0ba3db5242e9aba332e83.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_demoqbpE_af80e8eb65c3b8c30da0ba3db5242e9aba332e83.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_l7WFfQ5c_7fd63497d97324453d30ddc5bd188b8bfc11fdf6.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_l7WFfQ5c_7fd63497d97324453d30ddc5bd188b8bfc11fdf6.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_wWlP9n7R_f129ec89fb3e0f13132127acdb9cd0ab1a5fb3f8.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_wWlP9n7R_f129ec89fb3e0f13132127acdb9cd0ab1a5fb3f8.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_rAzw9RSv_ab16244e1939e7f00f0c9bc6cc18c5da9824decd.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_rAzw9RSv_ab16244e1939e7f00f0c9bc6cc18c5da9824decd.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_EPZ9r8N2_3edd585fba927cfc1f7f7a83f652ee2de8d07aff.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_EPZ9r8N2_3edd585fba927cfc1f7f7a83f652ee2de8d07aff.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_sWTZozvE_71a27bd752053e9f3a1092f7a2016c3976285179.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_sWTZozvE_71a27bd752053e9f3a1092f7a2016c3976285179.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_mKWzHP2t_6c2c7def0e34cfadceb26e9c173f4cca96d333ca.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_mKWzHP2t_6c2c7def0e34cfadceb26e9c173f4cca96d333ca.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_bcFdMJBV_c1df1f605c14d16b464460ce8af08b374d7c4d49.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_bcFdMJBV_c1df1f605c14d16b464460ce8af08b374d7c4d49.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_uzxGji7t_13cb349fe17d3f432670b5d76c6f2b40e7c9ca77.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_uzxGji7t_13cb349fe17d3f432670b5d76c6f2b40e7c9ca77.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_imWFlQ8O_02e2b3fb8b0b6661d6c0f4ddad836ee25bd64046.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_imWFlQ8O_02e2b3fb8b0b6661d6c0f4ddad836ee25bd64046.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_E5mbJuWB_ff7aead529ed12023fcd6209c8dd653349d094aa.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_E5mbJuWB_ff7aead529ed12023fcd6209c8dd653349d094aa.jpg"
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Calgary Downtown",
+   "map": "https://calgary.hmart.ca/img/ab_map_4.jpg",
+   "address": "1308 1 St SE, Calgary, AB T2G 0G8",
+   "phones": [
+    [
+     "",
+     "587-349-2887"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  },
+  {
+   "name": "Calgary Beaconhill",
+   "map": "https://calgary.hmart.ca/img/map_Calgary_BCH.jpg",
+   "address": "11810 Sarcee Trail NW, Calgary, AB T3R 0A1",
+   "phones": [
+    [
+     "",
+     "825-540-1292"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  }
+ ],
+ "company": [
+  [
+   "img",
+   "https://ab.hmart.ca/data/editor/1908/f92beae5b45551a96e4c997ae9b50d2c_1566841599_1571.jpg"
+  ],
+  [
+   "lead",
+   "充滿幸福歡樂的H-Mart歡迎光臨北美最大亞洲超市H-Mart"
+  ],
+  [
+   "img",
+   "https://calgary.hmart.ca/img/c10_1.jpg"
+  ],
+  [
+   "p",
+   "1982年在美國紐約皇后區伍德賽德(Woodside Queens )開設第一家命名“韓亞龍”的H-Mart一號店以來，韓亞龍不斷發展壯大，全方位進駐美國、加拿大。\n二十世紀九十年代基於“精誠與摯愛”的企業精神，構建總合物流系統、致力於建成一流的亞洲特色食品超市。\n二十一世紀進入第二個飛躍發展時期，成功打造出H - Mart企業品牌，創立了超級H - Mart，奠定了這一領域引領先行者的地位。\n我們H -Mart以總部為中心按區域、按門店經營，並使之有機結合的營運系統保障最佳的庫存、流通，為顧客提供新鮮、高品質、低價位商品。\nH - Mart將一如既往以“通過亞洲商品宣傳亞洲文化”、“貢獻地區社會暨移民社會”為使命，努力與顧客共同營造亞洲代表企業。 謝謝！"
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "關於H-MART會員卡"
+  ],
+  [
+   "h",
+   "H-MART SAVING CARD （H-MART 會員卡）"
+  ],
+  [
+   "p",
+   "立即申請H-MART 會員卡、即刻成為H-MART會員。H-MART 會員可享受累積點數優惠政策。 顧客使用H-MART 會員卡購物，可按購物金額累積點數。當達到規定點數即可於H-MART店內使用。"
+  ],
+  [
+   "h",
+   "1.累積點數"
+  ],
+  [
+   "p",
+   "按購物金額的1%累積點數。\n購物滿$1.00、積5點(相當於1¢）。\n500點相當於$1,累積達到2500點或以上方可使用點數。"
+  ],
+  [
+   "h",
+   "2.積分的使用"
+  ],
+  [
+   "p",
+   "阿爾伯塔州個門店均可使用H-MART 會員卡，請於付款時出示會員卡、並告知收銀員要使用積分\n使用積分須出示會員卡；會員卡如有丟失並由此造成積分被盜用等一切後果，本店概不負責。\n韓亞龍將遵守加拿大消費者保護法、並盡力保護客戶信息。"
+  ],
+  [
+   "h",
+   "相關H-MART會員卡的問答"
+  ],
+  [
+   "q",
+   "申請辦理會員卡需要付費嗎？"
+  ],
+  [
+   "a",
+   "免費辦理、無需任何費用。"
+  ],
+  [
+   "q",
+   "忘記攜帶會員卡還可以積分嗎？"
+  ],
+  [
+   "a",
+   "可使用申請會員卡註冊的電話號碼累積點數。"
+  ],
+  [
+   "q",
+   "使用會員卡，可以同時使用銀行卡或信用卡嗎？"
+  ],
+  [
+   "a",
+   "完全可以正常使用。"
+  ],
+  [
+   "q",
+   "到何處辦理H-MART會員卡？"
+  ],
+  [
+   "a",
+   "各門店客服中心均可辦理。"
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART商品退换规定"
+  ],
+  [
+   "h",
+   "商品退換規定"
+  ],
+  [
+   "h",
+   "一般商品"
+  ],
+  [
+   "p",
+   "七日內退換\n冷藏、冷凍暨新鮮商品-48小時之內方可退\n且，所有商品須保持購買時原有狀態。"
+  ],
+  [
+   "h",
+   "家電產品"
+  ],
+  [
+   "p",
+   "(購買14日之內保持原有狀態（未使用狀態）方可退換。"
+  ],
+  [
+   "h",
+   "化妝品"
+  ],
+  [
+   "p",
+   "若有開封或使用，則不予退換"
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "深受人們喜愛的 H-Mart Gift Card – 禮品卡，向親朋好友表達心意的禮品首選。"
+  ],
+  [
+   "img",
+   "https://calgary.hmart.ca/img/c7_1_Cn.jpg"
+  ],
+  [
+   "q",
+   "所謂H-Mart 禮品卡"
+  ],
+  [
+   "a",
+   "是由H-Mart發行、可於所有阿爾伯塔州H-Mart內按充值額、不限次數使用的購物卡。可續值使用。"
+  ],
+  [
+   "q",
+   "如何購買 H-Mart 禮品卡 ？"
+  ],
+  [
+   "a",
+   "H-Mart禮品卡可於阿爾伯塔州H-Mart客服中心（ Customer Service）購買，可任意充值$20以上金額。"
+  ],
+  [
+   "q",
+   "如何使用H-Mart禮品卡"
+  ],
+  [
+   "a",
+   "H-Mart禮品卡限用於阿爾伯塔州H-Mart內，并限於充值金額。每次使用金額將從充值額中扣除。"
+  ],
+  [
+   "q",
+   "H-Mart禮品卡使用規定"
+  ],
+  [
+   "a",
+   "- H-Mart禮品卡僅限於阿爾伯塔州韓亞龍超市內購物時使用。\n- H-Mart禮品卡一經售出概不退換。\n- 退換使用H-Mart禮品卡結算的商品，退換差額只能返退回H-Mart禮品卡。\n- 購買H-Mart禮品卡可贈送轉讓他人使用。\n- 若使用偽造等非正常發行禮品卡，無論金額多少都將被禁止使用。\n- 售出禮品卡發生損壞、丟失盜刷等情況，H-Mart概不負責。\n- H-Mart禮品卡不能用於店內其它商家。\n- 更多詳情請致電：780-758-5577 / 中文專線：780-758-5577"
+  ]
+ ],
+ "bakery": [],
+ "catering": [],
+ "popups": [],
+ "bbs1": {
+  "name": "公告",
+  "posts": []
+ },
+ "bbs2": {
+  "name": "活動",
+  "posts": [
+   {
+    "id": 1,
+    "title": "Beacon hill Store Lucky Draw Winners Announcement",
+    "blocks": [
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072408_5308.jpg"
+     ],
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072414_1827.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs3": {
+  "name": "中獎名單",
+  "posts": [
+   {
+    "id": 2,
+    "title": "Beacon hill Store Lucky Draw Winners Announcement",
+    "blocks": [
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072408_5308.jpg"
+     ],
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072414_1827.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs4": {
+  "name": "招聘信息",
+  "posts": []
+ }
+}

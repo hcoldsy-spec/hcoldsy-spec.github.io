@@ -1,0 +1,352 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://victoria.hmart.ca/data/file/slide/1179100262_pQGqrfb0_a3247ae7b07a3453e3a9d559349dd67a0227391d.jpg",
+    "href": "#/flyer"
+   }
+  ],
+  "banners": {
+   "flyer": "https://victoria.hmart.ca/data/file/banner/1179100262_dko9pScY_040045192f433697ec9fc7ab3136d191a785eef3.jpg",
+   "bakery": "https://victoria.hmart.ca/data/file/banner/1179100262_IWAxLfkB_95045572e74dbabac1e5d4a3a27131b3914da2df.jpg",
+   "catering": "https://victoria.hmart.ca/data/file/banner/408183860_t07wq2IY_11210b4e041cf25a7cb03f7e6dc7096917077069.jpg"
+  }
+ },
+ "flyer": {
+  "title": "Weekly Sale (Dec 25-Dec31)",
+  "intro": [],
+  "pdf": null,
+  "pages": [
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_3xaMIbLk_ca0a94753d7221a0c957d0031900eb3e8802145c.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_3xaMIbLk_ca0a94753d7221a0c957d0031900eb3e8802145c_600x0.jpg",
+    "w": 833,
+    "h": 881
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_P64k2n5o_7780c8043372f96580508f3782a1956b425ae907.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_P64k2n5o_7780c8043372f96580508f3782a1956b425ae907_600x0.jpg",
+    "w": 833,
+    "h": 2522
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_dRqc8Lyg_4f758e834c4d6120b60b2b07696d080f7c6dd0e3.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_dRqc8Lyg_4f758e834c4d6120b60b2b07696d080f7c6dd0e3_600x0.jpg",
+    "w": 833,
+    "h": 2160
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_c89UoQHx_42d15b099c7d342f33f562beb02ee2f4cfa9eb25.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_c89UoQHx_42d15b099c7d342f33f562beb02ee2f4cfa9eb25_600x0.jpg",
+    "w": 833,
+    "h": 2374
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_TgB7Sih6_5f4b564383eb976d687be695bdb8027c658c4fd9.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_TgB7Sih6_5f4b564383eb976d687be695bdb8027c658c4fd9_600x0.jpg",
+    "w": 833,
+    "h": 1062
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_bUsKpXtW_6a63be187f63899c17b9c4e78ec388b8c2b46940.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_bUsKpXtW_6a63be187f63899c17b9c4e78ec388b8c2b46940_600x0.jpg",
+    "w": 833,
+    "h": 2318
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_vlt75dBo_bcad2a837e67b688aadaa876406450d17a91ec93.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_vlt75dBo_bcad2a837e67b688aadaa876406450d17a91ec93_600x0.jpg",
+    "w": 833,
+    "h": 3213
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_3JuCb7ot_61362debd430c27262e36eac2f29ca59eae97153.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_3JuCb7ot_61362debd430c27262e36eac2f29ca59eae97153_600x0.jpg",
+    "w": 833,
+    "h": 2329
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_sdGF2cju_a751d3018a75de7d401f95d3370eade4f1c58099.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_sdGF2cju_a751d3018a75de7d401f95d3370eade4f1c58099_600x0.jpg",
+    "w": 833,
+    "h": 1113
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_9brNiEhg_e7104caa3e7d30e68289ec4ec80a16c08fa4381b.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_9brNiEhg_e7104caa3e7d30e68289ec4ec80a16c08fa4381b_600x0.jpg",
+    "w": 833,
+    "h": 2727
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_TAtkhJMG_5a2eca127728d9bfe273a1dbcaae29483c6c1151.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_TAtkhJMG_5a2eca127728d9bfe273a1dbcaae29483c6c1151_600x0.jpg",
+    "w": 833,
+    "h": 2731
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_b0VZs7gc_b3a66c7b4cac2e21c6a64b6ee10db19963cc3b2f.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_b0VZs7gc_b3a66c7b4cac2e21c6a64b6ee10db19963cc3b2f_600x0.jpg",
+    "w": 833,
+    "h": 2217
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_0kEGDJ1S_4dbe49f1ecdcdbb904f2ebbd71e310a5b199751d.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_0kEGDJ1S_4dbe49f1ecdcdbb904f2ebbd71e310a5b199751d_600x0.jpg",
+    "w": 833,
+    "h": 4630
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_3yVvHtp6_6908564b1807a3cbbafb954a32f229f9c885f31b.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_3yVvHtp6_6908564b1807a3cbbafb954a32f229f9c885f31b_600x0.jpg",
+    "w": 833,
+    "h": 2785
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_3I2CA9hf_2d2aa21b422ac594d75909fc35ddbfe8bfdc66fa.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_3I2CA9hf_2d2aa21b422ac594d75909fc35ddbfe8bfdc66fa_600x0.jpg",
+    "w": 833,
+    "h": 1057
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_YO28mgC3_cc1ac7737dd35c97bbd41959539caa672f17d046.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_YO28mgC3_cc1ac7737dd35c97bbd41959539caa672f17d046_600x0.jpg",
+    "w": 833,
+    "h": 1175
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_BlbwmHNf_38eac9a669a8e6bec4e9e4c2c5cea0dd3c7873d8.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_BlbwmHNf_38eac9a669a8e6bec4e9e4c2c5cea0dd3c7873d8_600x0.jpg",
+    "w": 833,
+    "h": 2591
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_z7hNrTPd_94ebcfb356340f14e1fb4f58b90c7e361b425254.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_z7hNrTPd_94ebcfb356340f14e1fb4f58b90c7e361b425254_600x0.jpg",
+    "w": 833,
+    "h": 1519
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_IbVF9acM_7636358065713290aa93d8078a52daae92691fc2.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_IbVF9acM_7636358065713290aa93d8078a52daae92691fc2_600x0.jpg",
+    "w": 833,
+    "h": 2255
+   },
+   {
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_gEnhlPaB_6618d42ff19a10d85599f68cba80e8d45798e9d7.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_gEnhlPaB_6618d42ff19a10d85599f68cba80e8d45798e9d7_600x0.jpg",
+    "w": 833,
+    "h": 2463
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Victoria",
+   "map": "https://victoria.hmart.ca/img/ab_map_4.jpg",
+   "address": "3147 Douglas St #315 Victoria, BC, V8Z 6E3",
+   "phones": [
+    [
+     "",
+     "778-430-3886"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  }
+ ],
+ "company": [
+  [
+   "img",
+   "https://victoria.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486067_3778.jpg"
+  ],
+  [
+   "img",
+   "https://victoria.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486002_5559.jpg"
+  ],
+  [
+   "p",
+   "Since H-Mart opened the first store in Woodside, Queens, N.Y in 1982, it has expanded remarkably in the USA and Canada, now operating as many as 42 stores.\nIn 1990s, we established the integrated logistics system for sales, distribution and administration to take a lead in Asian food retail industry under the slogan of \"passion and sincerity\".\nIn 2000s, our corporate brand(H-Mart) was successfully acknowledged in retail market, which enabled us to make a second take-off in business volume and store network, resultantly becoming a leader in the Asian Food Retail Industry. We pursue to provide quality products at the lowest price possible to customers through the entire resources planning system which secures optimal inventory, lowest purchasing cost and maintenance of freshness.\nH-Mart is serving customers at 42 stores in North America including the last store opened in Lynwood, Washington in December, 2008.\nWe are doing the upmost effort to enrich customer's life, while at the same time playing our active role in the community and society. Thank you."
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "Save more by collecting H-Points"
+  ],
+  [
+   "h",
+   "Club-H Saving Card(Membership Registration)"
+  ],
+  [
+   "p",
+   "You can become a member of H-Mart once you register for Club-H Saving Card. Club-H Saving Card allows you to collect H-Points from every purchase, and lets you redeem earned points towards goods when using H-Mart stores."
+  ],
+  [
+   "h",
+   "1. Collection H-Points"
+  ],
+  [
+   "p",
+   "You can collect 1% of your total purchase on your Club-H Saving Card. For every $1 spent, 5points(equivalent of 1cent) are provided. 500 H-Points correspond to $1. You can start using your points once you have 2,500 H-Points or more."
+  ],
+  [
+   "h",
+   "2. Redeeming H-Points"
+  ],
+  [
+   "p",
+   "Club -H Saving Card can be used at all H-Mart locations in Alberta. If you wish to use H-Points, please tell your cashier at the time of payment. When redeeming points, please be sure to bring your Saving Card with you. H-Mart is not responsible for any lost or stolen card. H-Mart respects Consumer Protection Policies of Canada, and will work hard to protect privacy of our customers."
+  ],
+  [
+   "h",
+   "Club-H Saving Card Q&A"
+  ],
+  [
+   "q",
+   "Do I have to pay any fee to register for my Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "H-Mart provides Club-H Saving Card for all customers absolutely fee. Therefore, no additional fees apply for registration."
+  ],
+  [
+   "q",
+   "If I left my Club-H Saving Card at home, can I still be provided with membership benefits?"
+  ],
+  [
+   "a",
+   "If you left your Card at home, please give your cashier the phone number you used to register for your Club-H Saving Card. Once verified, you can still be provided with all membership benefits except for redemption of your H-Point."
+  ],
+  [
+   "q",
+   "Can I pay with debit or credit card when using Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "Yes, you can still pay with your debit or credit card when using Club-H Saving Card."
+  ],
+  [
+   "q",
+   "Where can I register for my Club H-Saving Card?"
+  ],
+  [
+   "a",
+   "You can register instantly in-store at all H-Mart Alberta Customer Service Centers."
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "General merchandise"
+  ],
+  [
+   "p",
+   "Item must be returned in its original condition and packaging within 7days of purchase along with the original sales receipt for either an exchage or refund(original method of payment)\nThe frozen, refrigerated and fresh merchandise(Fruit, Vegetable, Meat, Fish, Milk, Ice Cream and others) must be returned in its original condition and packaging within 48 hours along with the original sales receipt for either an exchange or refund."
+  ],
+  [
+   "h",
+   "Electronics"
+  ],
+  [
+   "p",
+   "(original method of payment) within 14days of purchase along with the original sales receipts for either an exchange or refund(original method of payment)"
+  ],
+  [
+   "h",
+   "Deli &Hot Food Product"
+  ],
+  [
+   "p",
+   "Deli & Hot Food Product When the product is unsatisfactory, it is eligible for a full refund within 24 hours from the purchase time."
+  ],
+  [
+   "h",
+   "Cosmetics"
+  ],
+  [
+   "p",
+   "Opened or used cosmetics cannot be exchanged or returned."
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "H-Mart Gift Card – The Most Wanted Gift by Everyone. Show Your Appreciation to Friends and Family with H-Mart Gift Card."
+  ],
+  [
+   "img",
+   "https://victoria.hmart.ca/img/c7_1_En.jpg"
+  ],
+  [
+   "q",
+   "What is H-Mart Gift Card?"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are issued at the H-Mart Customer Service Centres and can be redeemed for merchandise at any H-Mart store located in the province of British Columbia. Any remaining balance on the Gift Card after purchase can be used for future purchases. H-Mart Gift Cards can be reloaded at any point but cannot be exchanged for cash"
+  ],
+  [
+   "q",
+   "How to Purchase H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards can be purchased at the H-Mart Customer Service Centre using cash, debit or credit card. The initial value of the Gift Card has to be more than $20"
+  ],
+  [
+   "q",
+   "How to Use H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are redeemable for merchandise at any H-Mart retail store in B.C. only. After using the Gift Card at the checkout, the balance will immediately be deducted from the purchase total."
+  ],
+  [
+   "q",
+   "H-Mart Gift Card Policy"
+  ],
+  [
+   "a",
+   "- H-Mart Gift Cards can be used towards purchasing goods at H-Mart stores in B.C. only.\n- H-Mart Gift Cards cannot be redeemed for cash\n- When returning goods for refund, the same dollar amount will be credited back to the H-Mart Gift Card used for the purchase\n- H-Mart Gift Cards are transferable and can be used as gifts for special occasions\n- H-Mart reserves the right to refuse, cancel or hold gift cards for suspected fraud, for cards mistakenly issued or for other violation of gift card policies.\n- H-Mart is not responsible for any lost, damaged or stolen Gift Cards\n- H-Mart Gift Cards cannot be used at tenant stores within H-Mart.\n- If you need further inquiry or assistance, please contact us at 780-758-5577"
+  ]
+ ],
+ "bakery": [
+  [
+   "img",
+   "https://victoria.hmart.ca/data/editor/2605/e631aa33c1b1f18b98f9a25dcb198d41_1779400564_7195.jpg"
+  ]
+ ],
+ "catering": [],
+ "popups": [],
+ "bbs1": {
+  "name": "Notice",
+  "posts": []
+ },
+ "bbs2": {
+  "name": "Event",
+  "posts": []
+ },
+ "bbs3": {
+  "name": "Rewards",
+  "posts": []
+ },
+ "bbs4": {
+  "name": "Hiring",
+  "posts": []
+ }
+}

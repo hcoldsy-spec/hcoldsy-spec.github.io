@@ -1,0 +1,326 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://ab.hmart.ca/data/file/slide/1613818094_wZR5GEbj_9e652bbf6b07afb2796aecbdb134c65025afb370.jpg",
+    "href": "#/flyer"
+   }
+  ],
+  "banners": {
+   "flyer": "https://ab.hmart.ca/data/file/banner/2_copy_8_1614105286_EG9NIlBO_085a53b5bcfed172873c6e5997d3820db3f46f2b.jpg",
+   "bakery": "https://ab.hmart.ca/data/file/banner/2_copy_8_1614105286_WzTLk3Nx_8c03674b60e28b2843b9f222c98ead53141f35a2.jpg",
+   "catering": "https://ab.hmart.ca/data/file/banner/2_copy_8_3091412006_hRHUY7C3_0d14e5ad1d4a566af8b3f4fa26e63d208e96bf5c.jpg"
+  }
+ },
+ "flyer": {
+  "title": "Weekly Flyer",
+  "intro": [
+   [
+    "p",
+    "2026's Last Flyer! · 2026년의 마지막 전단!"
+   ]
+  ],
+  "pdf": "https://ab.hmart.ca/data/file/flyer/3091412006_QoilpmDx_73f877e50e263cc67a04f831f25294a88b8a469c.pdf",
+  "pages": [
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_u92pksqa_82e0ee7758ee55d6caa741d642ef3dfc417edec8.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_u92pksqa_82e0ee7758ee55d6caa741d642ef3dfc417edec8.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_PZUDKYF7_b620466ae5df7ac3df909100e97fce1bc24c765e.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_PZUDKYF7_b620466ae5df7ac3df909100e97fce1bc24c765e.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_NCIgmld3_6392bc94d8efbeaf5e504b60de854879d9f2b72a.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_NCIgmld3_6392bc94d8efbeaf5e504b60de854879d9f2b72a.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_u2bX4eaZ_3e5855e1b00c4cf0d06234cbaa5c0101ce0dc10c.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_u2bX4eaZ_3e5855e1b00c4cf0d06234cbaa5c0101ce0dc10c.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_WMCEGgy5_f8c22f49fa7cedc5d4c427c6c0e3588292ff69b2.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_WMCEGgy5_f8c22f49fa7cedc5d4c427c6c0e3588292ff69b2.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_487wOFQj_1949a0f4c4821681a4fd04795d033d1a7af334d5.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_487wOFQj_1949a0f4c4821681a4fd04795d033d1a7af334d5.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_cjAfdREw_31317dd43fca2c443dda5f8425643f8f6e34b672.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_cjAfdREw_31317dd43fca2c443dda5f8425643f8f6e34b672.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_PAu5OaLl_3362ef6e0c1d99132f3d536e1296c6bd1fe67e08.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_PAu5OaLl_3362ef6e0c1d99132f3d536e1296c6bd1fe67e08.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_MZchPAIg_19f19a5f954d671fc09bffe660dc81a6a1ee76f1.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_MZchPAIg_19f19a5f954d671fc09bffe660dc81a6a1ee76f1.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_7Fl3DsWc_998a28cffc605db5794d33b5dba3ec1219046938.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_7Fl3DsWc_998a28cffc605db5794d33b5dba3ec1219046938.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_KVjtfZgc_647af508cb54145c3807d2337be776f54f54fa2e.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_KVjtfZgc_647af508cb54145c3807d2337be776f54f54fa2e.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_GV5F7lZ9_18a6516faf0fba1b49f17a6c2417a31ac0830e1b.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_GV5F7lZ9_18a6516faf0fba1b49f17a6c2417a31ac0830e1b.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_V6wyb71g_d3aec02585928f8b92af733848a2996f5d23ac89.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_V6wyb71g_d3aec02585928f8b92af733848a2996f5d23ac89.jpg"
+   },
+   {
+    "src": "https://ab.hmart.ca/data/file/flyer/3091412006_DdZ9zorb_5669fdf62432fc7462bc9f1d60a50171535df44c.jpg",
+    "thumb": "https://ab.hmart.ca/data/file/flyer/3091412006_DdZ9zorb_5669fdf62432fc7462bc9f1d60a50171535df44c.jpg"
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Edmonton South",
+   "map": "https://ab.hmart.ca/img/ab_map_1.jpg",
+   "address": "#570-3803 Calgary Trail NW, Edmonton, AB T6J 5M8",
+   "phones": [
+    [
+     "",
+     "780-758-5577"
+    ],
+    [
+     "BBQ",
+     "587-985-5464"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:30 PM"
+  },
+  {
+   "name": "Edmonton UA",
+   "map": "https://ab.hmart.ca/img/ab_map_3.jpg",
+   "address": "8225-112 st. NW Edmonton, AB T6G 2L9",
+   "phones": [
+    [
+     "",
+     "780-756-6777"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:30 PM"
+  }
+ ],
+ "company": [
+  [
+   "img",
+   "https://ab.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486067_3778.jpg"
+  ],
+  [
+   "img",
+   "https://ab.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486002_5559.jpg"
+  ],
+  [
+   "p",
+   "Since H-Mart opened the first store in Woodside, Queens, N.Y in 1982, it has expanded remarkably in the USA and Canada, now operating as many as 42 stores.\nIn 1990s, we established the integrated logistics system for sales, distribution and administration to take a lead in Asian food retail industry under the slogan of \"passion and sincerity\".\nIn 2000s, our corporate brand(H-Mart) was successfully acknowledged in retail market, which enabled us to make a second take-off in business volume and store network, resultantly becoming a leader in the Asian Food Retail Industry. We pursue to provide quality products at the lowest price possible to customers through the entire resources planning system which secures optimal inventory, lowest purchasing cost and maintenance of freshness.\nH-Mart is serving customers at 42 stores in North America including the last store opened in Lynwood, Washington in December, 2008.\nWe are doing the upmost effort to enrich customer's life, while at the same time playing our active role in the community and society. Thank you."
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "Save more by collecting H-Points"
+  ],
+  [
+   "h",
+   "Club-H Saving Card(Membership Registration)"
+  ],
+  [
+   "p",
+   "You can become a member of H-Mart once you register for Club-H Saving Card. Club-H Saving Card allows you to collect H-Points from every purchase, and lets you redeem earned points towards goods when using H-Mart stores."
+  ],
+  [
+   "h",
+   "1. Collection H-Points"
+  ],
+  [
+   "p",
+   "You can collect 1% of your total purchase on your Club-H Saving Card. For every $1 spent, 5points(equivalent of 1cent) are provided. 500 H-Points correspond to $1. You can start using your points once you have 2,500 H-Points or more."
+  ],
+  [
+   "h",
+   "2. Redeeming H-Points"
+  ],
+  [
+   "p",
+   "Club -H Saving Card can be used at all H-Mart locations in Alberta. If you wish to use H-Points, please tell your cashier at the time of payment. When redeeming points, please be sure to bring your Saving Card with you. H-Mart is not responsible for any lost or stolen card. H-Mart respects Consumer Protection Policies of Canada, and will work hard to protect privacy of our customers."
+  ],
+  [
+   "h",
+   "Club-H Saving Card Q&A"
+  ],
+  [
+   "q",
+   "Do I have to pay any fee to register for my Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "H-Mart provides Club-H Saving Card for all customers absolutely fee. Therefore, no additional fees apply for registration."
+  ],
+  [
+   "q",
+   "If I left my Club-H Saving Card at home, can I still be provided with membership benefits?"
+  ],
+  [
+   "a",
+   "If you left your Card at home, please give your cashier the phone number you used to register for your Club-H Saving Card. Once verified, you can still be provided with all membership benefits except for redemption of your H-Point."
+  ],
+  [
+   "q",
+   "Can I pay with debit or credit card when using Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "Yes, you can still pay with your debit or credit card when using Club-H Saving Card."
+  ],
+  [
+   "q",
+   "Where can I register for my Club H-Saving Card?"
+  ],
+  [
+   "a",
+   "You can register instantly in-store at all H-Mart Alberta Customer Service Centers."
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "General merchandise"
+  ],
+  [
+   "p",
+   "Item must be returned in its original condition and packaging within 7days of purchase along with the original sales receipt for either an exchage or refund(original method of payment)\nThe frozen, refrigerated and fresh merchandise(Fruit, Vegetable, Meat, Fish, Milk, Ice Cream and others) must be returned in its original condition and packaging within 48 hours along with the original sales receipt for either an exchange or refund."
+  ],
+  [
+   "h",
+   "Electronics"
+  ],
+  [
+   "p",
+   "(original method of payment) within 14days of purchase along with the original sales receipts for either an exchange or refund(original method of payment)"
+  ],
+  [
+   "h",
+   "Deli &Hot Food Product"
+  ],
+  [
+   "p",
+   "Deli & Hot Food Product When the product is unsatisfactory, it is eligible for a full refund within 24 hours from the purchase time."
+  ],
+  [
+   "h",
+   "Cosmetics"
+  ],
+  [
+   "p",
+   "Opened or used cosmetics cannot be exchanged or returned."
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "H-Mart Gift Card – The Most Wanted Gift by Everyone. Show Your Appreciation to Friends and Family with H-Mart Gift Card."
+  ],
+  [
+   "img",
+   "https://ab.hmart.ca/img/c7_1_En.jpg"
+  ],
+  [
+   "q",
+   "What is H-Mart Gift Card?"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are issued at the H-Mart Customer Service Centres and can be redeemed for merchandise at any H-Mart store located in the province of British Columbia. Any remaining balance on the Gift Card after purchase can be used for future purchases. H-Mart Gift Cards can be reloaded at any point but cannot be exchanged for cash"
+  ],
+  [
+   "q",
+   "How to Purchase H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards can be purchased at the H-Mart Customer Service Centre using cash, debit or credit card. The initial value of the Gift Card has to be more than $20"
+  ],
+  [
+   "q",
+   "How to Use H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are redeemable for merchandise at any H-Mart retail store in B.C. only. After using the Gift Card at the checkout, the balance will immediately be deducted from the purchase total."
+  ],
+  [
+   "q",
+   "H-Mart Gift Card Policy"
+  ],
+  [
+   "a",
+   "- H-Mart Gift Cards can be used towards purchasing goods at H-Mart stores in B.C. only.\n- H-Mart Gift Cards cannot be redeemed for cash\n- When returning goods for refund, the same dollar amount will be credited back to the H-Mart Gift Card used for the purchase\n- H-Mart Gift Cards are transferable and can be used as gifts for special occasions\n- H-Mart reserves the right to refuse, cancel or hold gift cards for suspected fraud, for cards mistakenly issued or for other violation of gift card policies.\n- H-Mart is not responsible for any lost, damaged or stolen Gift Cards\n- H-Mart Gift Cards cannot be used at tenant stores within H-Mart.\n- If you need further inquiry or assistance, please contact us at 780-758-5577"
+  ]
+ ],
+ "bakery": [],
+ "catering": [],
+ "popups": [],
+ "bbs1": {
+  "name": "Notice",
+  "posts": []
+ },
+ "bbs2": {
+  "name": "Event",
+  "posts": [
+   {
+    "id": 1,
+    "title": "UA Store Lucky Draw Winners Announcement",
+    "blocks": [
+     [
+      "img",
+      "https://ab.hmart.ca/data/editor/2508/cf9a5393a617cad417f644459d53fa4c_1754070233_1428.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs3": {
+  "name": "Rewards",
+  "posts": [
+   {
+    "id": 1,
+    "title": "Lucky Draw Winner for July",
+    "blocks": [
+     [
+      "img",
+      "https://ab.hmart.ca/data/editor/1908/9189c289d808c5c2ea5b2e2d147878bf_1564795951_5852.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs4": {
+  "name": "Hiring",
+  "posts": []
+ }
+}

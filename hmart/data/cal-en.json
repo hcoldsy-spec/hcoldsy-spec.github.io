@@ -1,0 +1,303 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://calgary.hmart.ca/data/file/slide/1613818094_wZR5GEbj_9e652bbf6b07afb2796aecbdb134c65025afb370.jpg",
+    "href": "#/flyer"
+   }
+  ],
+  "banners": {
+   "flyer": "https://calgary.hmart.ca/data/file/banner/2_copy_8_1614105286_EG9NIlBO_085a53b5bcfed172873c6e5997d3820db3f46f2b.jpg",
+   "bakery": "https://calgary.hmart.ca/data/file/banner/2_copy_8_1614105286_WzTLk3Nx_8c03674b60e28b2843b9f222c98ead53141f35a2.jpg",
+   "catering": "https://calgary.hmart.ca/data/file/banner/2_copy_8_3091412006_hRHUY7C3_0d14e5ad1d4a566af8b3f4fa26e63d208e96bf5c.jpg"
+  }
+ },
+ "flyer": {
+  "title": "Weekly Flyer",
+  "intro": [
+   [
+    "p",
+    "2026's Last Flyer! · 2026년의 마지막 전단!"
+   ]
+  ],
+  "pdf": "https://calgary.hmart.ca/data/file/flyer/3091412006_mXdPsCko_7853d18f58474454734e00389e93b8be9e0b60c7.pdf",
+  "pages": [
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_Mavbwdmi_29f25bafdfc3f2232d3024c12b6edf9a63c90141.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_Mavbwdmi_29f25bafdfc3f2232d3024c12b6edf9a63c90141.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_8okEG253_3c461038bc47ca369f5230c00e8092e9a51834f0.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_8okEG253_3c461038bc47ca369f5230c00e8092e9a51834f0.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_qRfeB2Od_80d67389a23217b93b4ed925f37d602b981ffddf.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_qRfeB2Od_80d67389a23217b93b4ed925f37d602b981ffddf.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_El9x1SpV_ec9f324f486592c94b9cd2d6438b0e68ca706cdd.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_El9x1SpV_ec9f324f486592c94b9cd2d6438b0e68ca706cdd.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_PD1AXeHd_127f7d9c63579c19a4743e82f04b56b64031a689.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_PD1AXeHd_127f7d9c63579c19a4743e82f04b56b64031a689.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_U8oqSjwd_dfcc857caed684bc7944bfa45e2a397f6b80829a.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_U8oqSjwd_dfcc857caed684bc7944bfa45e2a397f6b80829a.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_4AeByPaE_a6f1f41862fc090c9f05d2eac0956f25dbb40f3b.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_4AeByPaE_a6f1f41862fc090c9f05d2eac0956f25dbb40f3b.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_in8e4K5B_f7f6d9f7353ba8f0c370ae2e903ef7d1df284f35.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_in8e4K5B_f7f6d9f7353ba8f0c370ae2e903ef7d1df284f35.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_rGF8jgYz_2db492ec040da38af733792bb3f6b460ede6923e.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_rGF8jgYz_2db492ec040da38af733792bb3f6b460ede6923e.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_apEYsjlL_f9b3eee98b3bc7baa80afa68377c2a3faa31eda8.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_apEYsjlL_f9b3eee98b3bc7baa80afa68377c2a3faa31eda8.jpg"
+   },
+   {
+    "src": "https://calgary.hmart.ca/data/file/flyer/3091412006_G8o4YJCd_fc89b6fc80f393e8efb4a5d6825da8512c2653b1.jpg",
+    "thumb": "https://calgary.hmart.ca/data/file/flyer/3091412006_G8o4YJCd_fc89b6fc80f393e8efb4a5d6825da8512c2653b1.jpg"
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Calgary Downtown",
+   "map": "https://calgary.hmart.ca/img/ab_map_4.jpg",
+   "address": "1308 1 St SE, Calgary, AB T2G 0G8",
+   "phones": [
+    [
+     "",
+     "587-349-2887"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  },
+  {
+   "name": "Calgary Beaconhill",
+   "map": "https://calgary.hmart.ca/img/map_Calgary_BCH.jpg",
+   "address": "11810 Sarcee Trail NW, Calgary, AB T3R 0A1",
+   "phones": [
+    [
+     "",
+     "825-540-1292"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  }
+ ],
+ "company": [
+  [
+   "img",
+   "https://calgary.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486067_3778.jpg"
+  ],
+  [
+   "img",
+   "https://calgary.hmart.ca/data/editor/1811/a18365a1a4001279ec668be5189d0a6e_1542486002_5559.jpg"
+  ],
+  [
+   "p",
+   "Since H-Mart opened the first store in Woodside, Queens, N.Y in 1982, it has expanded remarkably in the USA and Canada, now operating as many as 42 stores.\nIn 1990s, we established the integrated logistics system for sales, distribution and administration to take a lead in Asian food retail industry under the slogan of \"passion and sincerity\".\nIn 2000s, our corporate brand(H-Mart) was successfully acknowledged in retail market, which enabled us to make a second take-off in business volume and store network, resultantly becoming a leader in the Asian Food Retail Industry. We pursue to provide quality products at the lowest price possible to customers through the entire resources planning system which secures optimal inventory, lowest purchasing cost and maintenance of freshness.\nH-Mart is serving customers at 42 stores in North America including the last store opened in Lynwood, Washington in December, 2008.\nWe are doing the upmost effort to enrich customer's life, while at the same time playing our active role in the community and society. Thank you."
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "Save more by collecting H-Points"
+  ],
+  [
+   "h",
+   "Club-H Saving Card(Membership Registration)"
+  ],
+  [
+   "p",
+   "You can become a member of H-Mart once you register for Club-H Saving Card. Club-H Saving Card allows you to collect H-Points from every purchase, and lets you redeem earned points towards goods when using H-Mart stores."
+  ],
+  [
+   "h",
+   "1. Collection H-Points"
+  ],
+  [
+   "p",
+   "You can collect 1% of your total purchase on your Club-H Saving Card. For every $1 spent, 5points(equivalent of 1cent) are provided. 500 H-Points correspond to $1. You can start using your points once you have 2,500 H-Points or more."
+  ],
+  [
+   "h",
+   "2. Redeeming H-Points"
+  ],
+  [
+   "p",
+   "Club -H Saving Card can be used at all H-Mart locations in Alberta. If you wish to use H-Points, please tell your cashier at the time of payment. When redeeming points, please be sure to bring your Saving Card with you. H-Mart is not responsible for any lost or stolen card. H-Mart respects Consumer Protection Policies of Canada, and will work hard to protect privacy of our customers."
+  ],
+  [
+   "h",
+   "Club-H Saving Card Q&A"
+  ],
+  [
+   "q",
+   "Do I have to pay any fee to register for my Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "H-Mart provides Club-H Saving Card for all customers absolutely fee. Therefore, no additional fees apply for registration."
+  ],
+  [
+   "q",
+   "If I left my Club-H Saving Card at home, can I still be provided with membership benefits?"
+  ],
+  [
+   "a",
+   "If you left your Card at home, please give your cashier the phone number you used to register for your Club-H Saving Card. Once verified, you can still be provided with all membership benefits except for redemption of your H-Point."
+  ],
+  [
+   "q",
+   "Can I pay with debit or credit card when using Club-H Saving Card?"
+  ],
+  [
+   "a",
+   "Yes, you can still pay with your debit or credit card when using Club-H Saving Card."
+  ],
+  [
+   "q",
+   "Where can I register for my Club H-Saving Card?"
+  ],
+  [
+   "a",
+   "You can register instantly in-store at all H-Mart Alberta Customer Service Centers."
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "Return & Exchange Policy"
+  ],
+  [
+   "h",
+   "General merchandise"
+  ],
+  [
+   "p",
+   "Item must be returned in its original condition and packaging within 7days of purchase along with the original sales receipt for either an exchage or refund(original method of payment)\nThe frozen, refrigerated and fresh merchandise(Fruit, Vegetable, Meat, Fish, Milk, Ice Cream and others) must be returned in its original condition and packaging within 48 hours along with the original sales receipt for either an exchange or refund."
+  ],
+  [
+   "h",
+   "Electronics"
+  ],
+  [
+   "p",
+   "(original method of payment) within 14days of purchase along with the original sales receipts for either an exchange or refund(original method of payment)"
+  ],
+  [
+   "h",
+   "Deli &Hot Food Product"
+  ],
+  [
+   "p",
+   "Deli & Hot Food Product When the product is unsatisfactory, it is eligible for a full refund within 24 hours from the purchase time."
+  ],
+  [
+   "h",
+   "Cosmetics"
+  ],
+  [
+   "p",
+   "Opened or used cosmetics cannot be exchanged or returned."
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "H-Mart Gift Card – The Most Wanted Gift by Everyone. Show Your Appreciation to Friends and Family with H-Mart Gift Card."
+  ],
+  [
+   "img",
+   "https://calgary.hmart.ca/img/c7_1_En.jpg"
+  ],
+  [
+   "q",
+   "What is H-Mart Gift Card?"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are issued at the H-Mart Customer Service Centres and can be redeemed for merchandise at any H-Mart store located in the province of British Columbia. Any remaining balance on the Gift Card after purchase can be used for future purchases. H-Mart Gift Cards can be reloaded at any point but cannot be exchanged for cash"
+  ],
+  [
+   "q",
+   "How to Purchase H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards can be purchased at the H-Mart Customer Service Centre using cash, debit or credit card. The initial value of the Gift Card has to be more than $20"
+  ],
+  [
+   "q",
+   "How to Use H-Mart Gift Card"
+  ],
+  [
+   "a",
+   "H-Mart Gift Cards are redeemable for merchandise at any H-Mart retail store in B.C. only. After using the Gift Card at the checkout, the balance will immediately be deducted from the purchase total."
+  ],
+  [
+   "q",
+   "H-Mart Gift Card Policy"
+  ],
+  [
+   "a",
+   "- H-Mart Gift Cards can be used towards purchasing goods at H-Mart stores in B.C. only.\n- H-Mart Gift Cards cannot be redeemed for cash\n- When returning goods for refund, the same dollar amount will be credited back to the H-Mart Gift Card used for the purchase\n- H-Mart Gift Cards are transferable and can be used as gifts for special occasions\n- H-Mart reserves the right to refuse, cancel or hold gift cards for suspected fraud, for cards mistakenly issued or for other violation of gift card policies.\n- H-Mart is not responsible for any lost, damaged or stolen Gift Cards\n- H-Mart Gift Cards cannot be used at tenant stores within H-Mart.\n- If you need further inquiry or assistance, please contact us at 780-758-5577"
+  ]
+ ],
+ "bakery": [],
+ "catering": [],
+ "popups": [],
+ "bbs1": {
+  "name": "Notice",
+  "posts": []
+ },
+ "bbs2": {
+  "name": "Event",
+  "posts": [
+   {
+    "id": 1,
+    "title": "Beacon hill Store Lucky Draw Winners Announcement",
+    "blocks": [
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072408_5308.jpg"
+     ],
+     [
+      "img",
+      "https://calgary.hmart.ca/data/editor/2508/efc7fe485d3ab4efb0551ac110529a88_1754072414_1827.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs3": {
+  "name": "Rewards",
+  "posts": []
+ },
+ "bbs4": {
+  "name": "Hiring",
+  "posts": []
+ }
+}

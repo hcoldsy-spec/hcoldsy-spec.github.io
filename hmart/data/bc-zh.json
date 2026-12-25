@@ -1,0 +1,594 @@
+{
+ "main": {
+  "slides": [
+   {
+    "src": "https://hmart.ca/data/file/slide/1613818094_LTjYWAK7_8db9bf82c1d73269e1084015deeeba18454fc193.png",
+    "href": ""
+   },
+   {
+    "src": "https://hmart.ca/data/file/slide/1613818094_RTSLtVu9_de4a28771902abf39bc67c467b2a9a9687b93dd4.png",
+    "href": ""
+   },
+   {
+    "src": "https://hmart.ca/data/file/slide/1613818094_vXjk6ybl_5b85b2171996f4438f5f07d00684c7a91bc01efb.png",
+    "href": ""
+   }
+  ],
+  "banners": {
+   "flyer": "https://hmart.ca/data/file/banner/1614105286_QDqwWhpj_f15e63bf524122b02e8a51b5b50bfd4a9368c320.jpg",
+   "bakery": "https://hmart.ca/data/file/banner/408183860_r6p48Bkm_c5daafd69d94e9d91388fe0b56d7313c4624364d.jpg",
+   "catering": "https://hmart.ca/data/file/banner/408183860_H7mqBcfV_29521cdfbc5d70cef44a9e5d8874ac8fd618fb79.jpg"
+  }
+ },
+ "flyer": {
+  "title": "DEC 24th (Thu) - DEC 30th (Wed)",
+  "intro": [
+   [
+    "p",
+    "DEC 24th (Thu) - DEC 30th (Wed)"
+   ]
+  ],
+  "pdf": null,
+  "pages": [
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_QskVfhGo_bda99605cdc8ef7731c50b0bd1b7a1f099719089.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_QskVfhGo_bda99605cdc8ef7731c50b0bd1b7a1f099719089_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_X0ZiqIQb_dd3f1f5aabfcc5edc6c651e9d01930ae1dd2ee69.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_X0ZiqIQb_dd3f1f5aabfcc5edc6c651e9d01930ae1dd2ee69_600x0.png",
+    "w": 800,
+    "h": 2156
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_oGMrDdVf_8b198cc3c85e059682be72a7ab464530a3d5924b.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_oGMrDdVf_8b198cc3c85e059682be72a7ab464530a3d5924b_600x0.png",
+    "w": 800,
+    "h": 2432
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_mwsvyEKe_676adf30c29c0e2e6e41027d8ea6b42c71d8d7c8.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_mwsvyEKe_676adf30c29c0e2e6e41027d8ea6b42c71d8d7c8_600x0.png",
+    "w": 800,
+    "h": 2432
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_wplW9H2V_268e5a4319cd00e8b7f3df31c02193d220935a7b.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_wplW9H2V_268e5a4319cd00e8b7f3df31c02193d220935a7b_600x0.png",
+    "w": 800,
+    "h": 1834
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_NGr7zsfv_de76b087beea7ac45092c6e17f14ccc681c9fe33.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_NGr7zsfv_de76b087beea7ac45092c6e17f14ccc681c9fe33_600x0.png",
+    "w": 800,
+    "h": 2246
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_HfVSMmg4_3f7f2de1265b191dabe35ff13323e357e82077c9.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_HfVSMmg4_3f7f2de1265b191dabe35ff13323e357e82077c9_600x0.png",
+    "w": 800,
+    "h": 2246
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_NMHSd8yg_7173406cabdc4d4bd9e22f526b9266c4f15285c8.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_NMHSd8yg_7173406cabdc4d4bd9e22f526b9266c4f15285c8_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_iQjWU0uF_6059c71957ec395a7aefe67aeff507f98896edce.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_iQjWU0uF_6059c71957ec395a7aefe67aeff507f98896edce_600x0.png",
+    "w": 1667,
+    "h": 2209
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_gpa1iQFr_a9c39af5bd064a23dcae9129172881b0763867d8.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_gpa1iQFr_a9c39af5bd064a23dcae9129172881b0763867d8_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_NpCQwhFa_988475a25bb61656773445fc9c99f282d2c86ac5.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_NpCQwhFa_988475a25bb61656773445fc9c99f282d2c86ac5_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_PQL1Vt5g_6146c1f2e98c77375b024b22bd64fcd03fcaccf9.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_PQL1Vt5g_6146c1f2e98c77375b024b22bd64fcd03fcaccf9_600x0.png",
+    "w": 800,
+    "h": 2446
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_iuk2ARVU_63ee921d96542e9bba593cd8b897457fa600544d.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_iuk2ARVU_63ee921d96542e9bba593cd8b897457fa600544d_600x0.png",
+    "w": 800,
+    "h": 1764
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_94gsBInz_8f20a57bb34a165b92e68d5d3a290e0f4555fb2f.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_94gsBInz_8f20a57bb34a165b92e68d5d3a290e0f4555fb2f_600x0.png",
+    "w": 800,
+    "h": 2370
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_dY4LCEI8_2dfe7d0e89f4e00fde7a2e0b7abee3fc519c0982.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_dY4LCEI8_2dfe7d0e89f4e00fde7a2e0b7abee3fc519c0982_600x0.png",
+    "w": 1668,
+    "h": 2209
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_bI34N8Tc_d394629aebbdbcbf61d2145b2678782da932cd02.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_bI34N8Tc_d394629aebbdbcbf61d2145b2678782da932cd02_600x0.png",
+    "w": 800,
+    "h": 1900
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_pJfe2YcA_45b0159c79df1de0b5cdad39a7f977f2978fa371.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_pJfe2YcA_45b0159c79df1de0b5cdad39a7f977f2978fa371_600x0.png",
+    "w": 800,
+    "h": 1900
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_FHQdyqL7_a2056e8292fab67cc9877f3ee5036b19ee48922c.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_FHQdyqL7_a2056e8292fab67cc9877f3ee5036b19ee48922c_600x0.png",
+    "w": 800,
+    "h": 3454
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_rsYHjO5e_97dded18716b96299887d6508973104fd5fe47bd.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_rsYHjO5e_97dded18716b96299887d6508973104fd5fe47bd_600x0.png",
+    "w": 800,
+    "h": 2208
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_5ou731de_c3da380a896fe22b5d0b2d14c3702a49f3049a7f.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_5ou731de_c3da380a896fe22b5d0b2d14c3702a49f3049a7f_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_0qCdZMwb_5e1c4738be03a2df0750f43fdd2f7e6eac2d1c9f.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_0qCdZMwb_5e1c4738be03a2df0750f43fdd2f7e6eac2d1c9f_600x0.png",
+    "w": 800,
+    "h": 2084
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_5c0F67Wv_26ae0f27468213dbd8aaad24a9c23bee32283c13.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_5c0F67Wv_26ae0f27468213dbd8aaad24a9c23bee32283c13_600x0.png",
+    "w": 800,
+    "h": 1460
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_FIgXfx83_74151f03698719a81ddf7db2e615219b06ca6801.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_FIgXfx83_74151f03698719a81ddf7db2e615219b06ca6801_600x0.png",
+    "w": 1668,
+    "h": 2210
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_dVmgUHOK_579d8c12580080b6113ad54bd10e9927bf0e432c.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_dVmgUHOK_579d8c12580080b6113ad54bd10e9927bf0e432c_600x0.png",
+    "w": 800,
+    "h": 1404
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_AY9veg5G_59b03ce5dec69cc9380bb8db725268254e10e414.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_AY9veg5G_59b03ce5dec69cc9380bb8db725268254e10e414_600x0.png",
+    "w": 800,
+    "h": 2620
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_gGqMsR4v_6c00fd0df7839cac933ed47b2fd69a77bc14d854.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_gGqMsR4v_6c00fd0df7839cac933ed47b2fd69a77bc14d854_600x0.png",
+    "w": 800,
+    "h": 1796
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_pngCKITm_907fb460f72bdd138255b3ed47c5868fa6140501.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_pngCKITm_907fb460f72bdd138255b3ed47c5868fa6140501_600x0.png",
+    "w": 800,
+    "h": 746
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_RSQCwnrz_191595c030cb2d29b869f23cd504c5a7ae4cd805.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_RSQCwnrz_191595c030cb2d29b869f23cd504c5a7ae4cd805_600x0.png",
+    "w": 1600,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_aEiAOX5b_7dc7819d34f401a1a8f862242eda970b14829016.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_aEiAOX5b_7dc7819d34f401a1a8f862242eda970b14829016_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_jvcKnLaF_45ce3ede5584e224ec0dcfe434d19957a3ca17a1.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_jvcKnLaF_45ce3ede5584e224ec0dcfe434d19957a3ca17a1_600x0.png",
+    "w": 1668,
+    "h": 2210
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_ORC5aHgl_1dd74c446797b85be2385fd219bbabb2fb0a7ff2.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_ORC5aHgl_1dd74c446797b85be2385fd219bbabb2fb0a7ff2_600x0.png",
+    "w": 1667,
+    "h": 2209
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_hZMfzHSl_eca0847d08b4abde10205e6505a5b76dc76d76af.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_hZMfzHSl_eca0847d08b4abde10205e6505a5b76dc76d76af_600x0.png",
+    "w": 1601,
+    "h": 2121
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_IYgXeHCS_d96b9e27e4893fae80e2730f8487ed31aecd42b1.jpeg",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_IYgXeHCS_d96b9e27e4893fae80e2730f8487ed31aecd42b1_600x0.jpg",
+    "w": 833,
+    "h": 1123
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_GVujBRrq_f2a71f000545fbab5859ed993a6283546a1a8157.jpeg",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_GVujBRrq_f2a71f000545fbab5859ed993a6283546a1a8157_600x0.jpg",
+    "w": 833,
+    "h": 1698
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_XsQRniMK_99342161c9252a5c5d090fa557dea3d8710f91cf.jpeg",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_XsQRniMK_99342161c9252a5c5d090fa557dea3d8710f91cf_600x0.jpg",
+    "w": 833,
+    "h": 2706
+   },
+   {
+    "src": "https://hmart.ca/data/file/flyer/408183860_XZcFiMPG_34a77f8b9d822a62f1302ace84e577d64afb7522.png",
+    "thumb": "https://hmart.ca/data/file/flyer/thumb-408183860_XZcFiMPG_34a77f8b9d822a62f1302ace84e577d64afb7522_600x0.png",
+    "w": 1601,
+    "h": 2121
+   }
+  ]
+ },
+ "stores": [
+  {
+   "name": "Coquitlam",
+   "map": "https://hmart.ca/img/c9_2.jpg",
+   "address": "#100 - 329 North Rd, Coquitlam BC V3K 3V8",
+   "phones": [
+    [
+     "",
+     "604-939-0159"
+    ],
+    [
+     "中文",
+     "604-349-1346"
+    ]
+   ],
+   "hours": "8:30 AM ~ 10:00 PM"
+  },
+  {
+   "name": "Downtown",
+   "map": "https://hmart.ca/img/c9_3.jpg",
+   "address": "#200 - 590 Robson St, Vancouver, BC V6B 2B7",
+   "phones": [
+    [
+     "",
+     "604-609-4567"
+    ]
+   ],
+   "hours": "9:00 AM ~ 10:00 PM"
+  },
+  {
+   "name": "Richmond",
+   "map": "https://hmart.ca/img/c9_4.jpg",
+   "address": "#1780-4151 Hazelbridge Way, Richmond, BC V6X4J7",
+   "phones": [
+    [
+     "",
+     "604-233-0496"
+    ]
+   ],
+   "hours": "9:00 AM ~ 9:00 PM"
+  },
+  {
+   "name": "Port Coquitlam",
+   "map": "https://hmart.ca/img/port.jpg",
+   "address": "#101-985 Nicola Ave, Port Coquitlam, BC V3B 8B2",
+   "phones": [
+    [
+     "",
+     "604-245-1416"
+    ],
+    [
+     "BBQ",
+     "604-468-2716"
+    ]
+   ],
+   "hours": "9:00 AM ~ 10:00 PM"
+  },
+  {
+   "name": "Dunbar",
+   "map": "https://hmart.ca/img/dunbarmap.jpg",
+   "address": "5557 Dunbar St, Vancouver, BC V6N 1W5",
+   "phones": [
+    [
+     "",
+     "604-264-5950"
+    ],
+    [
+     "BBQ",
+     "604-261-0463"
+    ]
+   ],
+   "hours": "9:00 AM ~ 10:00 PM"
+  },
+  {
+   "name": "UBC Express",
+   "map": "https://hmart.ca/img/ubcmap.jpg",
+   "address": "#106-5728 University Blvd, Vancouver, BC V6T 1K6",
+   "phones": [
+    [
+     "",
+     "604-224-3878"
+    ]
+   ],
+   "hours": "9:00 AM ~ 10:00 PM"
+  },
+  {
+   "name": "Coquitlam Centre",
+   "map": "https://hmart.ca/img/coqcmap.jpg",
+   "address": "2755 Lougheed Hwy. #12, Port Coquitlam, BC V3B 5Y9",
+   "phones": [
+    [
+     "",
+     "604-474-0508"
+    ]
+   ],
+   "hours": "8:30 AM ~ 9:00 PM"
+  }
+ ],
+ "company": [
+  [
+   "img",
+   "https://hmart.ca/data/editor/1908/ea50e7d0a13b1841979ccfd5b99911d9_1566840416_04.jpg"
+  ],
+  [
+   "lead",
+   "充滿幸福歡樂的H-Mart歡迎光臨北美最大亞洲超市H-Mart"
+  ],
+  [
+   "img",
+   "https://hmart.ca/img/c10_1.jpg"
+  ],
+  [
+   "p",
+   "1982年在美國紐約皇后區伍德賽德(Woodside Queens )開設第一家命名“韓亞龍”的H-Mart一號店以來，韓亞龍不斷發展壯大，全方位進駐美國、加拿大。\n二十世紀九十年代基於“精誠與摯愛”的企業精神，構建總合物流系統、致力於建成一流的亞洲特色食品超市。\n二十一世紀進入第二個飛躍發展時期，成功打造出H - Mart企業品牌，創立了超級H - Mart，奠定了這一領域引領先行者的地位。\n我們H -Mart以總部為中心按區域、按門店經營，並使之有機結合的營運系統保障最佳的庫存、流通，為顧客提供新鮮、高品質、低價位商品。\nH - Mart將一如既往以“通過亞洲商品宣傳亞洲文化”、“貢獻地區社會暨移民社會”為使命，努力與顧客共同營造亞洲代表企業。 謝謝！"
+  ]
+ ],
+ "customer": [
+  [
+   "t",
+   "5"
+  ],
+  [
+   "lead",
+   "關於H-MART會員卡"
+  ],
+  [
+   "h",
+   "H-MART SAVING CARD （H-MART 會員卡）"
+  ],
+  [
+   "p",
+   "立即申請H-MART 會員卡、即刻成為H-MART會員。H-MART 會員可享受累積點數優惠政策。 顧客使用H-MART 會員卡購物，可按購物金額累積點數。當達到規定點數即可於H-MART店內使用。"
+  ],
+  [
+   "h",
+   "1.累積點數"
+  ],
+  [
+   "p",
+   "按購物金額的1%累積點數。\n購物滿$1.00、積5點(相當於1¢）。\n500點相當於$1,累積達到2500點或以上方可使用點數。"
+  ],
+  [
+   "h",
+   "2.積分的使用"
+  ],
+  [
+   "p",
+   "溫哥華個門店均可使用H-MART 會員卡，請於付款時出示會員卡、並告知收銀員要使用積分\n使用積分須出示會員卡；會員卡如有丟失並由此造成積分被盜用等一切後果，本店概不負責。\n韓亞龍將遵守加拿大消費者保護法、並盡力保護客戶信息。"
+  ],
+  [
+   "h",
+   "相關H-MART會員卡的問答"
+  ],
+  [
+   "q",
+   "申請辦理會員卡需要付費嗎？"
+  ],
+  [
+   "a",
+   "免費辦理、無需任何費用。"
+  ],
+  [
+   "q",
+   "忘記攜帶會員卡還可以積分嗎？"
+  ],
+  [
+   "a",
+   "可使用申請會員卡註冊的電話號碼累積點數。"
+  ],
+  [
+   "q",
+   "使用會員卡，可以同時使用銀行卡或信用卡嗎？"
+  ],
+  [
+   "a",
+   "完全可以正常使用。"
+  ],
+  [
+   "q",
+   "到何處辦理H-MART會員卡？"
+  ],
+  [
+   "a",
+   "各門店客服中心均可辦理。"
+  ],
+  [
+   "t",
+   "6"
+  ],
+  [
+   "lead",
+   "H-MART商品退换规定"
+  ],
+  [
+   "p",
+   "在COVID-19疫情期間,為顧客和員工的安全和防疫,購買的商品不可退款及更換.敬請見諒!\n情期間,為顧客和員工的安全和防疫,購買的商品不可退款及更換.敬請見諒!"
+  ],
+  [
+   "h",
+   "商品退換規定"
+  ],
+  [
+   "h",
+   "一般商品"
+  ],
+  [
+   "p",
+   "七日內退換\n冷藏、冷凍暨新鮮商品-48小時之內方可退\n且，所有商品須保持購買時原有狀態。"
+  ],
+  [
+   "h",
+   "家電產品"
+  ],
+  [
+   "p",
+   "(購買14日之內保持原有狀態（未使用狀態）方可退換。"
+  ],
+  [
+   "h",
+   "化妝品"
+  ],
+  [
+   "p",
+   "若有開封或使用，則不予退換"
+  ],
+  [
+   "t",
+   "7"
+  ],
+  [
+   "lead",
+   "深受人們喜愛的 H-Mart Gift Card – 禮品卡，向親朋好友表達心意的禮品首選。"
+  ],
+  [
+   "img",
+   "https://hmart.ca/img/c7_1_Cn.jpg"
+  ],
+  [
+   "q",
+   "所謂H-Mart 禮品卡"
+  ],
+  [
+   "a",
+   "是由H-Mart發行、可於所有溫哥華H-Mart內按充值額、不限次數使用的購物卡。可續值使用。"
+  ],
+  [
+   "q",
+   "如何購買 H-Mart 禮品卡 ？"
+  ],
+  [
+   "a",
+   "H-Mart禮品卡可於溫哥華H-Mart客服中心（ Customer Service）購買，可任意充值$20以上金額。"
+  ],
+  [
+   "q",
+   "如何使用H-Mart禮品卡"
+  ],
+  [
+   "a",
+   "H-Mart禮品卡限用於溫哥華H-Mart內，并限於充值金額。每次使用金額將從充值額中扣除。"
+  ],
+  [
+   "q",
+   "H-Mart禮品卡使用規定"
+  ],
+  [
+   "a",
+   "- H-Mart禮品卡僅限於溫哥華韓亞龍超市內購物時使用。\n- H-Mart禮品卡一經售出概不退換。\n- 退換使用H-Mart禮品卡結算的商品，退換差額只能返退回H-Mart禮品卡。\n- 購買H-Mart禮品卡可贈送轉讓他人使用。\n- 若使用偽造等非正常發行禮品卡，無論金額多少都將被禁止使用。\n- 售出禮品卡發生損壞、丟失盜刷等情況，H-Mart概不負責。\n- H-Mart禮品卡不能用於店內其它商家。\n- 更多詳情請致電：604-939-0159。/ 中文專線：604-349-1346。"
+  ]
+ ],
+ "bakery": [
+  [
+   "img",
+   "https://hmart.ca/data/editor/2610/b884c3ea19b4153c05abad736aa2a1d2_1793288040_7318.jpg"
+  ]
+ ],
+ "catering": [
+  [
+   "img",
+   "https://hmart.ca/data/editor/2509/60e69eafef36899bc61ac00b2f1a99f8_1758128436_7294.jpg"
+  ]
+ ],
+ "popups": [
+  {
+   "id": 136,
+   "img": "https://hmart.ca/data/file/popup/408183860_fL9lSsgx_7ae1efcf68889de8f4a7b49ef5ca33d0fc333e5c.jpg",
+   "blocks": [
+    [
+     "img",
+     "https://hmart.ca/data/editor/2611/78a08801ee2ad80aa49745854f955438_1795197466_0358.jpg"
+    ]
+   ]
+  }
+ ],
+ "bbs1": {
+  "name": "料理方式",
+  "posts": []
+ },
+ "bbs2": {
+  "name": "活動",
+  "posts": [
+   {
+    "id": 1,
+    "title": "LUCKY 777 EVENT 抽獎活動",
+    "blocks": [
+     [
+      "img",
+      "https://hmart.ca/data/editor/2307/80be4a56db2d0dd9c957967363321b30_1688686936_128.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs3": {
+  "name": "营养成分表",
+  "posts": [
+   {
+    "id": 1,
+    "title": "Winners for the 3rd kakaotalk event",
+    "blocks": [
+     [
+      "img",
+      "https://hmart.ca/data/editor/1911/7ff5d8a93a6991bb6b7658c038abb2be_1575056847_7853.jpg"
+     ]
+    ]
+   }
+  ]
+ },
+ "bbs4": {
+  "name": "招聘信息",
+  "posts": [
+   {
+    "id": 1,
+    "title": "韓亞龍招聘信息",
+    "blocks": [
+     [
+      "p",
+      "H-MART招聘指南\n招聘部門/招聘人員/招聘時間/錄用程序\n食貨部,蔬菜部,水產部,家居用品部,收銀,驗收部,麵包房,快餐部等各個超市營業部. 各部門數名,招聘至滿員為止.\nA,應聘資格/B,薪金及福利/C,應聘方法/D,工作地點\nA)1,具合法工作身份 .2,能夠使用韓語,英語交流溝通的人員.\nB),1,薪金:面議.2,一天工作超過5小時提供午餐,入社3個月后可加入集團保險.\nC),1,申請材料: 英文或韓文的簡歷及個人介紹. 2,申請方法(電子郵件:hiring@hmart.ca ).\nD)申請時請註明工作部門及工作地點\n*步驟:入社申請>資料審核>第一輪合格通知>面試>最終合格通知\n*合格人員會得到個別通知.\n*如申請材料與事實不符,將取消入社資格."
+     ]
+    ]
+   }
+  ]
+ }
+}
