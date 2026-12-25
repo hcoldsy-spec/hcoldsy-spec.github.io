@@ -12,8 +12,8 @@ android {
         applicationId = "io.github.hcoldsy_spec.hmart"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1 // 새 파일을 낼 때마다 1씩 올린다
-        versionName = "1.0"
+        versionCode = 2 // 새 파일을 낼 때마다 1씩 올린다
+        versionName = "1.0.1"
     }
 
     // 서명 키는 저장소에 두지 않는다. 키가 바뀌면 이미 설치한 앱을 업데이트할 수 없다.
