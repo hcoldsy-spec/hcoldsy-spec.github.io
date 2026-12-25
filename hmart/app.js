@@ -5,18 +5,21 @@ const $ = id => document.getElementById(id);
 const KEY = 'jangbogi'; // 예전 버전에서 저장한 카드와 목록을 이어 쓰려고 이름을 그대로 둔다
 const BC = { fb: 'https://www.facebook.com/hmart.hanahreum', ig: 'https://www.instagram.com/hmart_vancouver/' };
 const AB = { fb: 'https://www.facebook.com/HmartAlberta/', ig: 'https://www.instagram.com/hmart_edm/' };
+// points: 포인트를 볼 수 있는 H Mart 공식 앱 [이름, 구글플레이, 앱스토어]
 const REGIONS = {
-  bc: { name: 'Metro Vancouver', host: 'hmart.ca', ...BC },
+  bc: { name: 'Metro Vancouver', host: 'hmart.ca', ...BC, points: ['H-Mart BC', 'com.hanas.membership', 'id6467169271'] },
   vic: { name: 'Victoria', host: 'victoria.hmart.ca', ...AB },
   edm: { name: 'Edmonton', host: 'ab.hmart.ca', ...AB },
   cal: { name: 'Calgary', host: 'calgary.hmart.ca', ...AB },
-  tor: { name: 'Toronto', ig: 'https://www.instagram.com/hmarttoronto/', kakao: 'https://pf.kakao.com/_YaCxfd' }, // 별도 사이트
+  tor: { name: 'Toronto', ig: 'https://www.instagram.com/hmarttoronto/', kakao: 'https://pf.kakao.com/_YaCxfd', points: ['Hmart Toronto', 'com.hmart.membership'] }, // 별도 사이트
 };
 const TORONTO = { flyer: '1-2-3-4', rewards: 'copy-of-flyer1', gift: 'h-plus-gift-card', catering: 'catering-menu', bbq: 'bbq', policy: 'store-policy-1', contact: 'contact-us' };
 const CODES = { ko: 'ko_KR', en: 'en_US', zh: 'zh_CN' };
 const BOARDS = ['bbs1', 'bbs2', 'bbs3', 'bbs4'];
 const FORMATS = ['CODE128', 'EAN13', 'UPC', 'CODE39'];
 const DAY = 864e5;
+const INSTALLED = matchMedia('(display-mode: standalone)').matches || !!navigator.standalone; // 설치한 앱으로 열렸는지
+const IOS = /iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 // 저장값과 백업 파일을 같은 규칙으로 정리한다.
 function clean(d) {
@@ -48,6 +51,7 @@ function el(tag, props = {}, ...kids) {
   return e;
 }
 const pic = (src, alt = '', more = {}) => el('img', { alt, loading: 'lazy', ...more, src });
+const icon = id => { const s = document.querySelector('#tabs svg').cloneNode(true); s.firstElementChild.setAttribute('href', '#i-' + id); return s; };
 const ext = (href, className, ...kids) => el('a', { href, className, target: '_blank', rel: 'noopener' }, ...kids);
 const mapUrl = s => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('H Mart ' + s.address);
 const official = type => `https://${REGIONS[db.region].host}/m/main.php?lang=${CODES[db.lang]}&type=${type}`;
@@ -69,9 +73,10 @@ function blocks(list, label) {
 }
 
 /* ---------- 공식 사이트 내용 불러오기 ---------- */
-let D = null, raw = '', state = 'loading', loadedAt = 0, turn = 0;
+let D = null, raw = '', state = 'loading', loadedAt = 0, turn = 0, retry = 0;
 async function load(quiet) {
   if (!db.region) return;
+  clearTimeout(retry);
   const mine = ++turn, name = db.region === 'tor' ? 'tor' : `${db.region}-${db.lang}`;
   if (!quiet) { D = null; raw = ''; state = 'loading'; }
   let text = '', next = null;
@@ -81,6 +86,7 @@ async function load(quiet) {
   } catch { /* 오프라인 */ }
   if (mine !== turn) return;
   if (next) loadedAt = Date.now();
+  else if (!D && navigator.onLine) retry = setTimeout(load, 5000, true); // 연결이 막 돌아왔을 때는 실패할 수 있어 다시 시도
   if (next ? text === raw : quiet) return;
   raw = text; D = next; state = D ? 'ok' : 'fail';
   badge(); route(true);
@@ -98,8 +104,9 @@ function slider() {
   }));
   const n = D.main.slides.length;
   if (n < 2) return track;
-  const go = i => track.scrollTo({ left: i * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
-  const now = () => Math.round(track.scrollLeft / track.clientWidth);
+  const step = () => track.children[1].offsetLeft - track.children[0].offsetLeft;
+  const go = i => track.scrollTo({ left: i * step(), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  const now = () => track.scrollLeft + track.clientWidth > track.scrollWidth - 2 ? n - 1 : Math.round(track.scrollLeft / step());
   const stop = () => clearInterval(slideTimer);
   const dots = D.main.slides.map((_, i) => el('button', { 'aria-label': `${i + 1}${t.slide}`, onclick: () => { stop(); go(i); } }));
   const mark = () => dots.forEach((d, i) => d.setAttribute('aria-current', i === now()));
@@ -119,13 +126,43 @@ function boardTabs() {
   return el('div', { className: 'boards' }, bar, ...lists);
 }
 const social = () => { const r = REGIONS[db.region]; return el('p', { className: 'social' }, r.fb && ext(r.fb, '', 'Facebook'), ext(r.ig, '', 'Instagram'), r.kakao && ext(r.kakao, '', 'KakaoTalk')); };
+// 동그란 바로가기. 게시판 구성은 밴쿠버만 다르다.
+const rounds = () => {
+  const [one, three] = db.region === 'bc' ? ['pot', 'leaf'] : ['news', 'cup'];
+  return el('div', { className: 'rounds' }, ...[
+    ['gift', D.bbs2.name, '#/board/bbs2'], [one, D.bbs1.name, '#/board/bbs1'], D.bakery.length && ['cake', t.bakery, '#/promo/bakery'], D.catering.length && ['tray', t.catering, '#/promo/catering'],
+    [three, D.bbs3.name, '#/board/bbs3'], ['help', t.service, '#/service'], ['job', D.bbs4.name, '#/board/bbs4'],
+  ].filter(Boolean).map(([i, name, href]) => el('a', { href }, icon(i), name)));
+};
+// 전단 앞쪽 몇 장. 그림이 커서 화면에 들어올 때만 받는다.
+function weekly() {
+  const f = D.flyer; if (!f.pages.length) return null;
+  const see = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { see.unobserve(e.target); e.target.src = e.target.dataset.src; } }), { rootMargin: '200px 0px' });
+  const row = f.pages.slice(0, 8).map((p, i) => {
+    const img = el('img', { alt: '', 'data-src': p.thumb }); see.observe(img);
+    return el('button', { className: 'zoom', 'aria-label': `${t.flyer} ${i + 1}${t.page} ${t.zoomIn}`, onclick: () => openViewer(f.pages, i, t.flyer, true) }, img);
+  });
+  return el('section', { className: 'weekly' }, el('h2', {}, t.flyer), el('a', { href: '#/flyer' }, `${t.more} ›`), /\d/.test(f.title) && el('p', { className: 'mut' }, f.title), el('div', {}, ...row));
+}
+// 제목으로 거르는 목록. 검색어는 뒤로 돌아왔을 때도 남는다.
+function finder(key, rows, all) {
+  const ul = el('ul', { className: 'posts' }), none = el('p', { className: 'mut' }, rows.length ? t.noResult : t.empty);
+  const draw = q => {
+    const hit = all || q ? rows.filter(r => r[0].toLowerCase().includes(q)) : [];
+    ul.replaceChildren(...hit.map(([title, href, kind]) => el('li', {}, el('a', { href }, title, kind && el('small', {}, kind))))); none.hidden = hit.length > 0 || !(all || q);
+  };
+  const box = (!all || rows.length > 10) && el('input', { type: 'search', placeholder: t.search, 'aria-label': t.search, value: sessionStorage.getItem(key) || '', oninput: e => { sessionStorage.setItem(key, e.target.value); draw(e.target.value.trim().toLowerCase()); } });
+  draw(box ? box.value.trim().toLowerCase() : '');
+  return [box, ul, none];
+}
+const everything = () => [...BOARDS.flatMap(b => D[b].posts.map(p => [p.title, `#/post/${b}/${p.id}`, D[b].name])), ...D.stores.map(s => [s.name, '#/stores', t.stores])];
 const cardStrip = () => el('a', { className: 'cardstrip', href: '#/card' }, el('strong', {}, db.card ? t.cardTitle : t.cardAsk), el('span', {}, db.card ? `${t.cardShow} ›` : '›'));
 
 const pages = {
   home() {
     if (db.region === 'tor') return [el('h1', {}, 'H MART Toronto'), cardStrip(), el('p', {}, t.torInfo), el('div', { className: 'links' }, ...Object.entries(TORONTO).map(([k, p]) => ext('https://www.hmartca.com/' + p, 'btn sub', t.tor[k]))), el('h2', {}, t.stores), ...storeList(), social()];
     const b = D.main.banners, promo = k => D[k].length ? el('a', { href: `#/promo/${k}` }, pic(b[k], t.promo)) : pic(b[k], t.promo);
-    return [el('h1', { className: 'sr' }, 'H MART ' + REGIONS[db.region].name), slider(), cardStrip(),
+    return [el('h1', { className: 'sr' }, 'H MART ' + REGIONS[db.region].name), everything().length > 10 && el('a', { className: 'find', href: '#/search' }, t.find(D.bbs1.name), icon('find')), slider(), rounds(), cardStrip(), weekly(),
       el('div', { className: 'banners' }, el('a', { href: '#/flyer' }, pic(b.flyer, t.flyer)), promo('bakery'), promo('catering')), boardTabs(), social()];
   },
   flyer() {
@@ -137,18 +174,15 @@ const pages = {
       el('div', { className: 'flyer' }, ...f.pages.map((p, i) => el('button', { className: 'zoom', 'aria-label': `${t.flyer} ${i + 1}${t.page} ${t.zoomIn}`, onclick: () => openViewer(f.pages, i, t.flyer, true) },
         pic(p.thumb, '', { width: p.w || 3, height: p.h || 4, loading: i < 2 ? 'eager' : 'lazy' }))))];
   },
-  stores: () => [el('h1', {}, t.stores), ...storeList()],
+  stores: () => [el('h1', {}, t.stores), ext('https://www.google.com/maps/search/?api=1&query=H+Mart', 'btn near', t.nearest + ' ↗'), ...storeList()],
   about: () => [el('h1', {}, t.about), ...blocks(D.company.filter(b => b[0] !== 't'), t.about)],
   service: () => [el('h1', {}, t.service), ...blocks(D.customer, t.service), ext(official('customer-opinion'), 'btn', t.opinion + ' ↗')],
   promo: k => D[k]?.length && ['bakery', 'catering'].includes(k) && [el('h1', {}, t.promo), ...blocks(D[k], t.promo)],
   board(b) {
     if (!BOARDS.includes(b)) return null;
-    const posts = D[b].posts, ul = el('ul', { className: 'posts' }), none = el('p', { className: 'mut' }, posts.length ? t.noResult : t.empty);
-    const draw = q => { const hit = posts.filter(p => p.title.toLowerCase().includes(q)); ul.replaceChildren(...hit.map(p => el('li', {}, el('a', { href: `#/post/${b}/${p.id}` }, p.title)))); none.hidden = hit.length > 0; };
-    const key = 'q-' + b, box = posts.length > 10 && el('input', { type: 'search', placeholder: t.search, 'aria-label': t.search, value: sessionStorage.getItem(key) || '', oninput: e => { sessionStorage.setItem(key, e.target.value); draw(e.target.value.trim().toLowerCase()); } });
-    draw(box ? box.value.trim().toLowerCase() : '');
-    return [el('h1', {}, D[b].name), box, ul, none];
+    return [el('h1', {}, D[b].name), ...finder('q-' + b, D[b].posts.map(p => [p.title, `#/post/${b}/${p.id}`]), true)];
   },
+  search: () => [el('h1', {}, t.searchTitle), ...finder('q', everything())],
   post(b, id) {
     const p = BOARDS.includes(b) && D[b].posts.find(x => x.id === +id);
     return p && [backTo(`#/board/${b}`), el('h1', {}, p.title), ...blocks(p.blocks, p.title)];
@@ -187,9 +221,9 @@ function route(again) {
     box.replaceChildren(...(out || (state === 'fail' ? [el('p', {}, t.noData), el('button', { onclick: () => { load(); route(true); } }, t.retry)] : [el('p', { className: 'mut' }, t.loading)])).filter(Boolean));
   }
   box.className = 'p-' + name;
-  document.querySelectorAll('#tabs a').forEach(a => a.hash.replace('#/', '') === (name === 'home' ? '' : name) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.querySelectorAll('#tabs a,#cart').forEach(a => a.hash.replace('#/', '') === (name === 'home' ? '' : name) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (name !== 'card') stopScan();
-  if (!again) { if (cameFrom !== null) $('main').focus({ preventScroll: true }); scrollTo(0, history.state?.y || 0); }
+  if (!again) { if (cameFrom !== null) (name === 'search' && box.querySelector('input') || $('main')).focus({ preventScroll: true }); scrollTo(0, history.state?.y || 0); }
   if (name === 'home' && D) popup();
   wake();
 }
@@ -211,7 +245,7 @@ function openMenu() {
     document.querySelector('header .logo').cloneNode(true), el('ul', {},
       go(t.home, '#/'), go(t.flyer, '#/flyer'), go(t.card, '#/card'), go(t.listTitle, '#/list'), go(t.stores, '#/stores'),
       ...(host ? [go(t.service, '#/service'), ...boardLinks().map(([n, h]) => go(n, h)), go(t.about, '#/about'), out(t.opinion, official('customer-opinion')), out(t.login, `https://${host}/bbs/login.php`)] : [out('hmartca.com', 'https://www.hmartca.com/')]),
-      go(t.settings, '#/settings')),
+      go(INSTALLED ? t.backup : t.settings, '#/settings')),
     el('div', { className: 'regions' }, ...regionButtons()));
   modal($('menu'));
 }
@@ -277,10 +311,12 @@ function renderList() {
   }));
   parts()[at]?.focus(); // 새로 그려도 누르던 단추에 머문다
   $('listEmpty').hidden = db.items.length > 0;
-  const sum = db.items.reduce((s, i) => s + i.price * i.qty, 0), left = db.budget - sum;
+  const left = db.items.filter(i => !i.done).length;
+  $('cartN').hidden = !left; $('cartN').textContent = left; $('cart').setAttribute('aria-label', t.listTitle + (left ? ` ${left}` : ''));
+  const sum = db.items.reduce((s, i) => s + i.price * i.qty, 0), rest = db.budget - sum;
   $('sum').textContent = money(sum);
-  $('budgetMsg').textContent = !db.budget ? '' : left >= 0 ? t.left(money(left)) : t.over(money(-left));
-  $('budgetMsg').className = db.budget && left < 0 ? 'err' : 'mut';
+  $('budgetMsg').textContent = !db.budget ? '' : rest >= 0 ? t.left(money(rest)) : t.over(money(-rest));
+  $('budgetMsg').className = db.budget && rest < 0 ? 'err' : 'mut';
 }
 function update() { save(); renderList(); }
 function add(name, price = 0) {
@@ -323,10 +359,13 @@ function renderCard(editing = false) {
     draw(c); $('holder').textContent = c.name; $('num').textContent = c.num;
     $('phoneBox').hidden = !c.phone; $('phoneView').textContent = c.phone;
     const p = Number(c.pts) || 0;
-    $('ptsBox').hidden = !p; $('realCard').hidden = !club;
-    $('ptsView').textContent = club ? t.ptsWorth(p.toLocaleString(), money(p / 500)) : p.toLocaleString();
-    $('ptsHint').textContent = club ? `${p < 2500 ? t.ptsNeed((2500 - p).toLocaleString()) : t.ptsReady} (${t.ptsRule})` : '';
+    $('ptsBox').hidden = !p; $('ptsCan').hidden = !p || !club; $('realCard').hidden = !club;
+    $('ptsView').textContent = p.toLocaleString(); $('ptsGoal').textContent = club && p < 2500 ? ' / 2,500' : '';
+    $('ptsWorth').textContent = money(p < 2500 ? 0 : p / 500);
+    $('ptsHint').textContent = club && p ? `${p < 2500 ? t.ptsNeed((2500 - p).toLocaleString()) : t.ptsReady} (${t.ptsRule})` : '';
   }
+  const [app, play, apple] = REGIONS[db.region]?.points || [], link = !IOS ? play && `https://play.google.com/store/apps/details?id=${play}` : apple && `https://apps.apple.com/ca/app/${apple}`;
+  $('ptsApp').hidden = !link; if (link) { $('ptsApp').href = link; $('ptsApp').textContent = t.ptsApp(app); }
   for (const [id, k] of [['cNum', 'num'], ['cName', 'name'], ['cPhone', 'phone'], ['cPts', 'pts']]) $(id).value = c?.[k] || '';
   $('cFmt').value = c?.fmt || 'CODE128';
   wake();
@@ -394,6 +433,8 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; $('i
 $('install').onclick = () => { ask?.prompt(); ask = null; $('install').hidden = true; };
 
 /* ---------- 시작 ---------- */
+$('installBox').hidden = $('backupTitle').hidden = INSTALLED;
+if (INSTALLED) document.querySelector('#settings h1').dataset.t = 'backup'; // 설치한 앱에서는 백업만 남는다
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) stopScan(); else if (Date.now() - loadedAt > 36e5) load(true); // 켜 둔 앱도 새 전단을 받는다
   wake();

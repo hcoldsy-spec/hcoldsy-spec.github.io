@@ -1,5 +1,5 @@
 // 앱 파일을 바꾸면 버전을 올린다.
-const SHELL = 'hmart-v3', DATA = 'hmart-data', PICS = 'hmart-pics';
+const SHELL = 'hmart-v4', DATA = 'hmart-data', PICS = 'hmart-pics';
 const FILES = ['./', 'style.css', 'app.js', 'strings.js', 'viewer.js', 'barcode.js', 'montserrat.woff2', 'intro.webp', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable.png', 'apple-touch-icon.png', 'data/tor.json'];
 const MAX_PICS = 120;
 
