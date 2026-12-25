@@ -1,5 +1,5 @@
 import { T } from './strings.js';
-import { openViewer } from './viewer.js';
+import { modal, openViewer } from './viewer.js';
 
 const $ = id => document.getElementById(id);
 const KEY = 'jangbogi'; // 예전 버전에서 저장한 카드와 목록을 이어 쓰려고 이름을 그대로 둔다
@@ -213,7 +213,7 @@ function openMenu() {
       ...(host ? [go(t.service, '#/service'), ...boardLinks().map(([n, h]) => go(n, h)), go(t.about, '#/about'), out(t.opinion, official('customer-opinion')), out(t.login, `https://${host}/bbs/login.php`)] : [out('hmartca.com', 'https://www.hmartca.com/')]),
       go(t.settings, '#/settings')),
     el('div', { className: 'regions' }, ...regionButtons()));
-  $('menu').showModal();
+  modal($('menu'));
 }
 const regionButtons = () => Object.entries(REGIONS).map(([k, r]) => el('button', { className: k === 'tor' ? 'yellow' : k === 'bc' ? 'blue' : 'green', 'aria-pressed': k === db.region, onclick: () => setRegion(k) }, r.name));
 function setRegion(k) {
@@ -227,7 +227,7 @@ function setRegion(k) {
 function openRegion() {
   const logo = document.querySelector('header .logo').cloneNode(true);
   $('region').replaceChildren(...(db.region ? [el('button', { className: 'x', 'aria-label': t.close, onclick: () => $('region').close() }, '✕')] : []), logo, el('p', {}, t.pickRegion), el('div', { className: 'regions' }, ...regionButtons()), el('div', { className: 'langs' }, ...[...document.querySelectorAll('.strip [data-lang]')].map(b => { const c = b.cloneNode(true); c.onclick = () => { setLang(c.dataset.lang); openRegion(); }; return c; })));
-  if (!$('region').open) $('region').showModal();
+  modal($('region'));
 }
 $('region').addEventListener('cancel', e => { if (!db.region) e.preventDefault(); });
 $('region').addEventListener('close', () => { if (!db.region) openRegion(); });
@@ -263,7 +263,7 @@ function popup() {
   const shut = hide => { if (hide) { db.hidden[p.id] = Date.now(); save(true); } $('popup').close(); popup(); }; // 광고가 더 있으면 이어서
   $('popup').replaceChildren(el('a', { href: `#/popup/${p.id}`, 'aria-label': t.detail, onclick: () => $('popup').close() }, pic(p.img, t.notice, { loading: 'eager' })),
     el('div', {}, el('button', { onclick: () => shut(true) }, t.hide24), el('button', { onclick: () => shut(false) }, t.close)));
-  $('popup').showModal();
+  modal($('popup'));
 }
 
 /* ---------- 장보기 목록 ---------- */

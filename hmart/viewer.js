@@ -45,9 +45,11 @@ function play(on) {
   const b = document.querySelector('[data-v=play]');
   b.setAttribute('aria-pressed', on); b.textContent = on ? '❚❚' : '▶';
 }
+// 첫 단추에 초점 테두리가 생기지 않게 창 자체에 초점을 둔다.
+export function modal(d) { if (!d.open) d.showModal(); d.focus({ preventScroll: true }); }
 export function openViewer(list, i, label, canAdd) {
   pages = list; $('vImg').alt = label; $('vAdd').hidden = !canAdd; $('vMsg').textContent = '';
-  $('viewer').showModal(); show(i);
+  modal($('viewer')); show(i);
 }
 
 $('viewer').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) acts[b.dataset.v](); });

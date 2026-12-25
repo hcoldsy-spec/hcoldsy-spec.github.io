@@ -102,10 +102,10 @@
   <button class="menuBtn"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg><span data-t="menu"></span></button>
 </nav>
 
-<dialog id="menu" class="side" data-a="menu" autofocus></dialog>
-<dialog id="region" class="full" data-a="region" autofocus></dialog>
-<dialog id="popup" data-a="notice" autofocus></dialog>
-<dialog id="viewer" class="full" data-a="flyer" autofocus>
+<dialog id="menu" class="side" data-a="menu" tabindex="-1"></dialog>
+<dialog id="region" class="full" data-a="region" tabindex="-1"></dialog>
+<dialog id="popup" data-a="notice" tabindex="-1"></dialog>
+<dialog id="viewer" class="full" data-a="flyer" tabindex="-1">
   <div class="v-bar"><span id="vCount" role="status"></span><button data-v="out" data-a="zoomOut">−</button><button data-v="in" data-a="zoomIn">+</button><button data-v="rot" data-a="rotate">↻</button><button data-v="play" data-a="play" aria-pressed="false">▶</button><button data-v="close" data-a="close">✕</button></div>
   <div id="vStage"><div id="vBox"><img id="vImg" alt=""></div></div>
   <button class="v-nav" data-v="prev" data-a="prev">‹</button><button class="v-nav next" data-v="next" data-a="next">›</button>
