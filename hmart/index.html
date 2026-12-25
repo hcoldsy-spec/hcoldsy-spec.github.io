@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>장보기 수첩 · H Mart 비공식</title>
+<meta name="description" content="H Mart Canada 장보기를 돕는 비공식 개인용 앱">
+<meta name="theme-color" content="#1f5a41">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="장보기 수첩">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>장보기 수첩</h1><button id="install" hidden>앱 설치</button></header>
+<main>
+<section id="list">
+  <h2>장보기 목록</h2>
+  <form id="addForm" class="row">
+    <input id="name" placeholder="예: 두부" aria-label="품목" maxlength="80" required>
+    <input id="price" type="number" min="0" step="0.01" inputmode="decimal" placeholder="가격 $" aria-label="개당 가격">
+    <button>추가</button>
+  </form>
+  <div id="quick" class="chips" aria-label="자주 사는 품목"></div>
+  <ul id="items"></ul>
+  <p id="empty" class="mut">살 물건을 추가하세요.</p>
+  <div class="total"><span>예상 합계 <small>(세금 제외)</small></span><strong id="sum">$0.00</strong></div>
+  <label class="field">예산 $ <input id="budget" type="number" min="0" step="1" inputmode="decimal"></label>
+  <p id="budgetMsg" role="status"></p>
+  <div class="row"><button class="sub" id="share">목록 공유</button><button class="sub" id="clearDone">담은 물건 지우기</button></div>
+</section>
+
+<section id="card" hidden>
+  <h2>멤버십 카드</h2>
+  <div id="cardView" hidden>
+    <div class="pass"><p id="holder"></p><svg id="bars" role="img" aria-label="회원 바코드"></svg><p id="num"></p></div>
+    <p class="mut">계산대에서 화면 밝기를 최대로 올려 보여주세요. 이 화면에서는 화면이 꺼지지 않습니다.</p>
+    <p>포인트 메모: <strong id="ptsView"></strong></p>
+    <button class="sub" id="editCard">카드 수정</button>
+  </div>
+  <form id="cardForm">
+    <label class="field">카드 번호 <input id="cNum" autocomplete="off" maxlength="40" required></label>
+    <label class="field">이름 (선택) <input id="cName" maxlength="40"></label>
+    <label class="field">바코드 종류 <select id="cFmt"><option value="CODE128">CODE 128 (기본)</option><option value="EAN13">EAN-13</option><option value="UPC">UPC-A</option><option value="CODE39">CODE 39</option></select></label>
+    <label class="field">포인트 메모 (선택) <input id="cPts" type="number" min="0" inputmode="numeric"></label>
+    <p id="cardErr" class="err" role="alert"></p>
+    <div class="row"><button>저장</button><button type="button" class="sub" id="scan" hidden>카메라로 스캔</button><button type="button" class="sub" id="delCard" hidden>카드 삭제</button></div>
+    <p class="mut">카드 번호는 이 기기에만 저장됩니다. H Mart 계정과는 연결되지 않아 포인트는 직접 적어야 합니다.</p>
+  </form>
+  <div id="scanBox" hidden><video id="video" playsinline muted></video><button class="sub" id="stopScan">스캔 중지</button></div>
+</section>
+
+<section id="shop" hidden>
+  <h2>H Mart 사이트</h2>
+  <label class="field">지역 <select id="region"></select></label>
+  <div id="links" class="links"></div>
+  <h2>매장 찾기</h2>
+  <button id="near">내 주변 매장 지도 열기</button>
+  <ul id="stores"></ul>
+  <p class="mut">2026년 12월 24일 공식 사이트 기준입니다. 휴일 영업시간은 전화로 확인하세요.</p>
+</section>
+
+<section id="more" hidden>
+  <h2>백업</h2>
+  <p class="mut">휴대폰을 바꾸기 전에 저장하세요. 파일에 카드 번호가 들어 있습니다.</p>
+  <div class="row"><button id="exp">백업 저장</button><label class="btn sub">백업 불러오기<input id="imp" type="file" accept="application/json" hidden></label></div>
+  <p id="impMsg" role="status"></p>
+  <h2>설치 방법</h2>
+  <p>iPhone: Safari 공유 버튼 → 홈 화면에 추가<br>Android: Chrome 메뉴 → 앱 설치</p>
+  <h2>안내</h2>
+  <p>개인이 만든 비공식 앱이며 H Mart와 제휴하거나 승인받지 않았습니다.</p>
+</section>
+</main>
+<nav aria-label="메뉴">
+  <a href="#list">목록</a><a href="#card">멤버십</a><a href="#shop">매장·쇼핑</a><a href="#more">더보기</a>
+</nav>
+<script src="barcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
