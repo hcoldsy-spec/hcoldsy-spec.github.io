@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>장보기 수첩 · H Mart 비공식</title>
 <meta name="description" content="H Mart Canada 장보기를 돕는 비공식 개인용 앱">
-<meta name="theme-color" content="#1f5a41">
+<meta name="theme-color" content="#5e5c66">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="장보기 수첩">
 <link rel="manifest" href="manifest.webmanifest">
@@ -14,10 +14,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>장보기 수첩</h1><button id="install" hidden>앱 설치</button></header>
+<header><div class="bar"><h1>장보기 수첩<small>H Mart 비공식</small></h1><button id="install" hidden>앱 설치</button></div></header>
 <main>
 <section id="list">
-  <h2>장보기 목록</h2>
+  <div class="hero"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 118Q62 70 88 8"/><path d="M46 96q-20 -4 -18 -22q18 4 18 22zM46 96q20 2 26-14q-18-6-26 14z"/><path d="M58 76q-20 -4 -18 -22q18 4 18 22zM58 76q20 2 26-14q-18-6-26 14z"/><path d="M69 55q-20 -4 -18 -22q18 4 18 22zM69 55q20 2 26-14q-18-6-26 14z"/><path d="M79 33q-20 -4 -18 -22q18 4 18 22zM79 33q20 2 26-14q-18-6-26 14z"/></svg><h2><span>오늘의</span>장보기 목록</h2><p>합계와 예산을 보면서 담으세요</p></div>
   <form id="addForm" class="row">
     <input id="name" placeholder="예: 두부" aria-label="품목" maxlength="80" required>
     <input id="price" type="number" min="0" step="0.01" inputmode="decimal" placeholder="가격 $" aria-label="개당 가격">
@@ -33,10 +33,10 @@
 </section>
 
 <section id="card" hidden>
-  <h2>멤버십 카드</h2>
+  <div class="hero"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 118Q62 70 88 8"/><path d="M46 96q-20 -4 -18 -22q18 4 18 22zM46 96q20 2 26-14q-18-6-26 14z"/><path d="M58 76q-20 -4 -18 -22q18 4 18 22zM58 76q20 2 26-14q-18-6-26 14z"/><path d="M69 55q-20 -4 -18 -22q18 4 18 22zM69 55q20 2 26-14q-18-6-26 14z"/><path d="M79 33q-20 -4 -18 -22q18 4 18 22zM79 33q20 2 26-14q-18-6-26 14z"/></svg><h2><span>계산대에서 바로</span>멤버십 카드</h2><p>인터넷이 없어도 열립니다</p></div>
   <div id="cardView" hidden>
     <div class="pass"><p id="holder"></p><svg id="bars" role="img" aria-label="회원 바코드"></svg><p id="num"></p></div>
-    <p class="mut">계산대에서 화면 밝기를 최대로 올려 보여주세요. 이 화면에서는 화면이 꺼지지 않습니다.</p>
+    <p class="mut">계산대에서 화면 밝기를 최대로 올려 보여주세요. 지원하는 기기에서는 화면이 꺼지지 않습니다.</p>
     <p>포인트 메모: <strong id="ptsView"></strong></p>
     <button class="sub" id="editCard">카드 수정</button>
   </div>
@@ -53,7 +53,7 @@
 </section>
 
 <section id="shop" hidden>
-  <h2>H Mart 사이트</h2>
+  <div class="hero leaf"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54"/><circle cx="60" cy="60" r="47"/><path d="M60 60L102 60A42 42 0 0 1 93 85Z"/><path d="M60 60L90 90A42 42 0 0 1 66 102Z"/><path d="M60 60L60 102A42 42 0 0 1 35 93Z"/><path d="M60 60L30 90A42 42 0 0 1 18 66Z"/><path d="M60 60L18 60A42 42 0 0 1 27 35Z"/><path d="M60 60L30 30A42 42 0 0 1 54 18Z"/><path d="M60 60L60 18A42 42 0 0 1 85 27Z"/><path d="M60 60L90 30A42 42 0 0 1 102 54Z"/></svg><h2><span>이번 주</span>전단과 매장</h2><p>지역을 고르면 다음에도 기억합니다</p></div>
   <label class="field">지역 <select id="region"></select></label>
   <div id="links" class="links"></div>
   <h2>매장 찾기</h2>
@@ -63,6 +63,7 @@
 </section>
 
 <section id="more" hidden>
+  <div class="hero leaf"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54"/><circle cx="60" cy="60" r="47"/><path d="M60 60L102 60A42 42 0 0 1 93 85Z"/><path d="M60 60L90 90A42 42 0 0 1 66 102Z"/><path d="M60 60L60 102A42 42 0 0 1 35 93Z"/><path d="M60 60L30 90A42 42 0 0 1 18 66Z"/><path d="M60 60L18 60A42 42 0 0 1 27 35Z"/><path d="M60 60L30 30A42 42 0 0 1 54 18Z"/><path d="M60 60L60 18A42 42 0 0 1 85 27Z"/><path d="M60 60L90 30A42 42 0 0 1 102 54Z"/></svg><h2><span>설치와 백업</span>더보기</h2><p>휴대폰을 바꿔도 이어서 쓰세요</p></div>
   <h2>백업</h2>
   <p class="mut">휴대폰을 바꾸기 전에 저장하세요. 파일에 카드 번호가 들어 있습니다.</p>
   <div class="row"><button id="exp">백업 저장</button><label class="btn sub">백업 불러오기<input id="imp" type="file" accept="application/json" hidden></label></div>

@@ -1,5 +1,5 @@
 // 파일을 바꾸면 버전을 올린다.
-const CACHE = 'jangbogi-v1';
+const CACHE = 'jangbogi-v2';
 const FILES = ['./', 'style.css', 'app.js', 'barcode.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
