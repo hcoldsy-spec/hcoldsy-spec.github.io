@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hcoldsy_spec.hmart",
+    "sha256_cert_fingerprints": ["69:86:36:4C:A7:F3:DB:D7:43:94:98:55:63:28:1B:BC:3C:DE:F8:2E:62:F2:BA:1D:72:BB:CC:AA:03:D5:B2:A8"]
+  }
+}]

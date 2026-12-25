@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flyer">주간 전단</string>
+    <string name="card">멤버십</string>
+    <string name="list">장보기 목록</string>
+</resources>

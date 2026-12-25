@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">H MART</string>
+    <string name="file_provider" translatable="false">io.github.hcoldsy_spec.hmart.fileprovider</string>
+    <string name="asset_statements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://hcoldsy-spec.github.io\"}}]</string>
+    <string name="flyer">Weekly Flyer</string>
+    <string name="card">Membership</string>
+    <string name="list">Shopping list</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="flyer" android:icon="@drawable/shortcut_flyer" android:shortcutShortLabel="@string/flyer">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="io.github.hcoldsy_spec.hmart" android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity" android:data="https://hcoldsy-spec.github.io/hmart/#/flyer" />
+    </shortcut>
+    <shortcut android:shortcutId="card" android:icon="@drawable/shortcut_card" android:shortcutShortLabel="@string/card">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="io.github.hcoldsy_spec.hmart" android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity" android:data="https://hcoldsy-spec.github.io/hmart/#/card" />
+    </shortcut>
+    <shortcut android:shortcutId="list" android:icon="@drawable/shortcut_list" android:shortcutShortLabel="@string/list">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="io.github.hcoldsy_spec.hmart" android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity" android:data="https://hcoldsy-spec.github.io/hmart/#/list" />
+    </shortcut>
+</shortcuts>

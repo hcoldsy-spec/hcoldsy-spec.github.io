@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flyer">每週特價</string>
+    <string name="card">會員卡</string>
+    <string name="list">購物清單</string>
+</resources>
