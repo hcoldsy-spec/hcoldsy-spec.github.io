@@ -33,5 +33,5 @@ jobs:
           git commit -m "H Mart 전단·소식 갱신"
           git pull --rebase
           git push
-          # 이 토큰으로 올린 커밋은 Pages 배포를 일으키지 않아 직접 요청한다
+          # 올리기만 해서는 배포가 안 될 수 있어 직접 요청한다(둘 다 되면 앞의 배포는 저절로 취소된다)
           if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi
