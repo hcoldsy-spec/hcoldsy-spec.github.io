@@ -328,7 +328,18 @@
   ]
  ],
  "catering": [],
- "popups": [],
+ "popups": [
+  {
+   "id": 24,
+   "img": "https://victoria.hmart.ca/data/file/popup/408183860_OaV3egXY_5f333c19b6da6f478c0979c11e90ce78d5d4f104.jpg",
+   "blocks": [
+    [
+     "img",
+     "https://victoria.hmart.ca/data/editor/2612/b92558a98915ac5119979c553b8956d7_1798743224_8289.png"
+    ]
+   ]
+  }
+ ],
  "bbs1": {
   "name": "公告",
   "posts": []
