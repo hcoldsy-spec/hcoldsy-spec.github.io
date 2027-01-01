@@ -13,127 +13,109 @@
   }
  },
  "flyer": {
-  "title": "Weekly Sale (Dec 25-Dec31)",
+  "title": "Weekly Sale(Jan 1-Jan 7)",
   "intro": [],
   "pdf": null,
   "pages": [
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_WcfsPkdz_3782ca4f9a3423d769d322b70c1a678ec6ddd501.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_WcfsPkdz_3782ca4f9a3423d769d322b70c1a678ec6ddd501_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_m2Xe6yOw_8ae19f1f17a468c306b349eb4ee04a6d0f2e434c.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_m2Xe6yOw_8ae19f1f17a468c306b349eb4ee04a6d0f2e434c_600x0.jpg",
     "w": 833,
-    "h": 1981
+    "h": 1934
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_4tCgFEGr_78f4326133e3319a13e1ac642db0e51e25ea48fe.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_4tCgFEGr_78f4326133e3319a13e1ac642db0e51e25ea48fe_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_s9WuJEfl_e7f3bef915a6e14f9ce9413530f9e2e8cec9d9d8.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_s9WuJEfl_e7f3bef915a6e14f9ce9413530f9e2e8cec9d9d8_600x0.jpg",
     "w": 833,
-    "h": 2152
+    "h": 2042
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_A97xfuE2_388cc298cd8f56723adfe6957983ca175fcadec3.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_A97xfuE2_388cc298cd8f56723adfe6957983ca175fcadec3_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_iyohPqwH_7ebe4fdd16699e7405ba70aa9753e260f8362bdc.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_iyohPqwH_7ebe4fdd16699e7405ba70aa9753e260f8362bdc_600x0.jpg",
     "w": 833,
-    "h": 2517
+    "h": 1559
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_AFRnWb3y_35e62acb5d10da9d71e7bea2ae435247f41e5b7d.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_AFRnWb3y_35e62acb5d10da9d71e7bea2ae435247f41e5b7d_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Ak3LSnKj_a53c0e57668f2f6d90b0ba56a4730e9b7a2d96ec.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Ak3LSnKj_a53c0e57668f2f6d90b0ba56a4730e9b7a2d96ec_600x0.jpg",
     "w": 833,
-    "h": 2387
+    "h": 2878
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_m0UWw5dJ_0811de33c9aa5a9df21e4102332330f03fd48569.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_m0UWw5dJ_0811de33c9aa5a9df21e4102332330f03fd48569_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_47hrXszt_690374a88453084ff4f28fe86229914028a4d359.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_47hrXszt_690374a88453084ff4f28fe86229914028a4d359_600x0.jpg",
     "w": 833,
-    "h": 1062
+    "h": 2240
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_YSaBtHbD_e0ab2d78487e58a3d81066eba8cc43cd881db80b.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_YSaBtHbD_e0ab2d78487e58a3d81066eba8cc43cd881db80b_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_KE5vMrWa_db84eca8c47b35989ffc3382edf9b79df51943da.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_KE5vMrWa_db84eca8c47b35989ffc3382edf9b79df51943da_600x0.jpg",
     "w": 833,
-    "h": 2358
+    "h": 2401
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_8A6gM7rm_99dbefbbaa8d89ec87a73fc94d27bc3a24613b76.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_8A6gM7rm_99dbefbbaa8d89ec87a73fc94d27bc3a24613b76_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Yo1nm5wN_822ffe309c68f718ccb0ed96511c9d3aefe4b9b6.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Yo1nm5wN_822ffe309c68f718ccb0ed96511c9d3aefe4b9b6_600x0.jpg",
     "w": 833,
-    "h": 3213
+    "h": 1904
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_7igKmt4X_f5d014f624a8e79a5e9480627cb9d39655e90b46.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_7igKmt4X_f5d014f624a8e79a5e9480627cb9d39655e90b46_600x0.jpg",
-    "w": 833,
-    "h": 2329
-   },
-   {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_uHjvfFeA_985da2fd0ca88bd110459a3ea918a58db8626d13.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_uHjvfFeA_985da2fd0ca88bd110459a3ea918a58db8626d13_600x0.jpg",
-    "w": 833,
-    "h": 1112
-   },
-   {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Ng6VsXel_eb04080030cbfd8f715e6b1601df35f03d31266f.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Ng6VsXel_eb04080030cbfd8f715e6b1601df35f03d31266f_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_BIGaEU71_7afc789dfce8d225370ca238870501c6b5bc521d.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_BIGaEU71_7afc789dfce8d225370ca238870501c6b5bc521d_600x0.jpg",
     "w": 833,
     "h": 2727
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_rbihyFwI_0f4873d41d6c685021970be5b83770406bcbfafd.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_rbihyFwI_0f4873d41d6c685021970be5b83770406bcbfafd_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Rgt3bMPp_1a3a191a68f4a949c64862b7209ed7e21ff49895.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Rgt3bMPp_1a3a191a68f4a949c64862b7209ed7e21ff49895_600x0.jpg",
     "w": 833,
     "h": 2731
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_rg871HJX_e57d251922e62f0df53a98586b7e486cf428d525.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_rg871HJX_e57d251922e62f0df53a98586b7e486cf428d525_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_QeAMGPmZ_98be8a5d6e74d7557bce7fa7d7b989da8e613cbc.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_QeAMGPmZ_98be8a5d6e74d7557bce7fa7d7b989da8e613cbc_600x0.jpg",
     "w": 833,
-    "h": 2217
+    "h": 2726
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_UoAI36rm_d3e34688f754a6136bceb6828eaebc1ea7af2fa8.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_UoAI36rm_d3e34688f754a6136bceb6828eaebc1ea7af2fa8_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_CA3Xdv7a_5701c6d0a66a9f2f76b872c8b09c7f7894f37ac7.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_CA3Xdv7a_5701c6d0a66a9f2f76b872c8b09c7f7894f37ac7_600x0.jpg",
     "w": 833,
-    "h": 4630
+    "h": 3732
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_0Cj7Uc1w_a0fff1d15a88e70e2780fa9dc060e2ea422ca523.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_0Cj7Uc1w_a0fff1d15a88e70e2780fa9dc060e2ea422ca523_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_lGSXwHk2_3592a3dc20442ca5fbfa050395ce4bcc9f47c6ad.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_lGSXwHk2_3592a3dc20442ca5fbfa050395ce4bcc9f47c6ad_600x0.jpg",
     "w": 833,
-    "h": 2785
+    "h": 1882
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_hZHPc9gv_229dab8b4388c2355f80c86e2609e9f656fb63af.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_hZHPc9gv_229dab8b4388c2355f80c86e2609e9f656fb63af_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_O6zhwVgn_32773019e8117ce5a8019cf5f9a4b67378f76434.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_O6zhwVgn_32773019e8117ce5a8019cf5f9a4b67378f76434_600x0.jpg",
     "w": 833,
     "h": 1057
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Ho4uDnS1_82c9c61cf152e414721c042018ec12490e9239d5.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Ho4uDnS1_82c9c61cf152e414721c042018ec12490e9239d5_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_tBAQVYcp_30d18952c7cd7c0ddab633146b5920fd1dba8ca0.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_tBAQVYcp_30d18952c7cd7c0ddab633146b5920fd1dba8ca0_600x0.jpg",
     "w": 833,
-    "h": 1175
+    "h": 2597
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_Rgu5GOKk_1a3427af9f9a9882151536fe39b889a0b1bb9817.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_Rgu5GOKk_1a3427af9f9a9882151536fe39b889a0b1bb9817_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_8B4czHKE_0dd65d30288942e211cf6a36fe96f20e79cb1efd.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_8B4czHKE_0dd65d30288942e211cf6a36fe96f20e79cb1efd_600x0.jpg",
     "w": 833,
-    "h": 2591
+    "h": 1556
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_iHhTM8d0_0352d9b44adbae020b4463d70d59d9e1907f24fe.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_iHhTM8d0_0352d9b44adbae020b4463d70d59d9e1907f24fe_600x0.jpg",
-    "w": 833,
-    "h": 1519
-   },
-   {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_1tSGsvoh_62184f46b5262966f35f5614bd075f3c16fe4131.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_1tSGsvoh_62184f46b5262966f35f5614bd075f3c16fe4131_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_YKUtqABl_7128bef9c067a95dbabaad0633c53d6c40d6456b.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_YKUtqABl_7128bef9c067a95dbabaad0633c53d6c40d6456b_600x0.jpg",
     "w": 833,
     "h": 2255
    },
    {
-    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_tUzjgPkq_2d61fb25c266132f87646a99011a115bcf5aaf19.jpg",
-    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_tUzjgPkq_2d61fb25c266132f87646a99011a115bcf5aaf19_600x0.jpg",
+    "src": "https://victoria.hmart.ca/data/file/flyer/408183860_hCm0BjI5_7c27fef649ec169aad8fdc7b831e4f7e89b98c2d.jpg",
+    "thumb": "https://victoria.hmart.ca/data/file/flyer/thumb-408183860_hCm0BjI5_7c27fef649ec169aad8fdc7b831e4f7e89b98c2d_600x0.jpg",
     "w": 833,
     "h": 2463
    }
